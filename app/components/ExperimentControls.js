@@ -10,7 +10,7 @@ const buttonClass =
 // Experiment settings + control buttons. Inputs are not wired to anything yet.
 // The only live behaviour is tracking whether an experiment is running, which
 // enables/disables the buttons accordingly.
-export default function ExperimentControls() {
+export default function ExperimentControls({ connected, onCaptureFrame, onCaptureInference }) {
   const [inExperiment, setInExperiment] = useState(false);
 
   return (
@@ -77,10 +77,20 @@ export default function ExperimentControls() {
       <hr className="border-zinc-400 dark:border-zinc-600" />
 
       <div className="flex flex-wrap gap-2 text-sm">
-        <button type="button" className={buttonClass} disabled={inExperiment}>
+        <button
+          type="button"
+          className={buttonClass}
+          disabled={inExperiment || !connected}
+          onClick={onCaptureFrame}
+        >
           Capture cam frame
         </button>
-        <button type="button" className={buttonClass} disabled={inExperiment}>
+        <button
+          type="button"
+          className={buttonClass}
+          disabled={inExperiment || !connected}
+          onClick={onCaptureInference}
+        >
           Capture cam frame + inference
         </button>
       </div>
