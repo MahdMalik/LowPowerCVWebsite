@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-// Shared console window. `logs` is an array of strings owned by the parent.
+// Shared console window. `logs` is owned by the parent.
 // Used by EspSerialLog and WebsiteSerialLog.
 export default function LogConsole({ title, logs, onClear, emptyText = "No logs yet." }) {
   const scrollRef = useRef(null);
@@ -28,9 +28,10 @@ export default function LogConsole({ title, logs, onClear, emptyText = "No logs 
         {logs.length === 0 ? (
           <div className="text-zinc-500">{emptyText}</div>
         ) : (
+          // Each entry is a string, or { text, className } to color the line.
           logs.map((line, i) => (
-            <div key={i} className="whitespace-pre-wrap">
-              {line}
+            <div key={i} className={`whitespace-pre-wrap ${line.className ?? ""}`}>
+              {typeof line === "string" ? line : line.text}
             </div>
           ))
         )}

@@ -7,6 +7,9 @@ import WebsiteSerialLog from "./WebsiteSerialLog";
 import LastImage from "./LastImage";
 import ExperimentControls from "./ExperimentControls";
 
+// How many ESP serial log entries to keep before dropping the oldest.
+const MAX_ESP_LOGS = 500;
+
 function timestamp(line) {
   return `${new Date().toLocaleTimeString()}  ${line}`;
 }
@@ -33,7 +36,11 @@ export default function Dashboard() {
   const [lastImage, setLastImage] = useState(null);
   const espRef = useRef(null);
 
-  const addEspLog = useCallback((line) => setEspLogs((prev) => [...prev, timestamp(line)]), []);
+  // ESP log entries are objects ({ kind, text, time, level? }); EspSerialLog formats them.
+  const addEspEntry = useCallback(
+    (entry) => setEspLogs((prev) => [...prev.slice(-(MAX_ESP_LOGS - 1)), entry]),
+    [],
+  );
   const addWebsiteLog = useCallback(
     (line) => setWebsiteLogs((prev) => [...prev, timestamp(line)]),
     [],
@@ -45,7 +52,11 @@ export default function Dashboard() {
       onLog: addWebsiteLog,
       onSent: (obj) => addWebsiteLog(`sent ${MsgTypeName[obj.t] ?? obj.t}`),
       onMessage: (msg) => {
-        addEspLog(describeIncoming(msg));
+        if (msg.type === "serialLog") {
+          addEspEntry({ kind: "log", level: msg.level, text: msg.text, time: msg.time });
+          return;
+        }
+        addEspEntry({ kind: "msg", text: describeIncoming(msg), time: Date.now() });
         if (msg.type === "cameraFrame") {
           setLastImage({ kind: "raw", dim: msg.dim, bytes: msg.bytes });
         } else if (msg.type === "modelInference") {
@@ -61,7 +72,7 @@ export default function Dashboard() {
     espRef.current = esp;
     esp.connect();
     return () => esp.close();
-  }, [addEspLog, addWebsiteLog]);
+  }, [addEspEntry, addWebsiteLog]);
 
   return (
     <main className="mx-auto flex w-full max-w-6xl flex-col gap-4 p-4">

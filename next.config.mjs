@@ -3,6 +3,7 @@ const nextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  reactStrictMode: false,
   turbopack: {
     rules: {
       "*.css": {
