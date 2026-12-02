@@ -1,9 +1,42 @@
 "use client";
 
-// Placeholder for the last picture received from the ESP32.
+import { useEffect, useRef, useState } from "react";
+import { decodeFrame, drawFrame } from "@/lib/image";
+
+// Canvas resolution. Drawn at 2x the on-screen size so skeleton lines stay sharp.
+const CANVAS_SIZE = 608;
+
+// Last picture received from the ESP32, drawn on a canvas.
 // image.kind is "raw" (camera capture only) or "annotated" (capture + keypoints).
-// Pixels are not drawn yet.
+// Nothing is written to disk; each new image replaces the previous one.
 export default function LastImage({ image }) {
+  const canvasRef = useRef(null);
+  const [error, setError] = useState(null);
+
+  useEffect(() => {
+    if (!image) return;
+    let cancelled = false;
+
+    decodeFrame(image.bytes, image.dim)
+      .then((frame) => {
+        if (cancelled) return;
+        drawFrame(
+          canvasRef.current,
+          frame,
+          image.dim,
+          image.kind === "annotated" ? image.keypoints : null,
+        );
+        setError(null);
+      })
+      .catch((err) => {
+        if (!cancelled) setError(`could not decode image: ${err.message}`);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [image]);
+
   const label =
     image?.kind === "raw"
       ? `Camera capture (${image.dim}x${image.dim})`
@@ -18,8 +51,15 @@ export default function LastImage({ image }) {
         <span className="text-xs font-normal">{label}</span>
       </div>
       <div className="flex items-center justify-center p-2">
-        <div className="flex aspect-square h-76 items-center justify-center border border-dashed border-zinc-400 text-sm text-zinc-500">
-          {image ? "image received (not rendered yet)" : "no image"}
+        <div className="relative flex aspect-square h-76 items-center justify-center border border-dashed border-zinc-400 text-sm text-zinc-500">
+          <canvas
+            ref={canvasRef}
+            width={CANVAS_SIZE}
+            height={CANVAS_SIZE}
+            className={image && !error ? "h-full w-full" : "hidden"}
+          />
+          {!image && "no image"}
+          {error && <span className="p-2 text-center text-red-600">{error}</span>}
         </div>
       </div>
     </section>
