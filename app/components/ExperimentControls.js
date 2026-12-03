@@ -9,6 +9,7 @@ const buttonClass =
 
 const PHASE_LABEL = {
   startIdle: "measuring starting idle baseline",
+  warmup: "warm-up inferences (not recorded)",
   inferring: "running inferences",
   finalIdle: "measuring final idle baseline",
 };
@@ -27,6 +28,8 @@ export default function ExperimentControls({
     modelType: "",
     experimentType: "latency_energy",
     seed: "0",
+    warmup: "2",
+    resolution: "224",
     mode: "error",
   });
   const set = (key) => (e) => setSettings((s) => ({ ...s, [key]: e.target.value }));
@@ -52,7 +55,7 @@ export default function ExperimentControls({
         </span>
       </div>
 
-      <div className="grid grid-cols-1 gap-3 text-sm sm:grid-cols-2 lg:grid-cols-5">
+      <div className="grid grid-cols-1 gap-3 text-sm sm:grid-cols-4 lg:grid-cols-7">
         <label className="flex flex-col gap-1">
           Num images
           <input
@@ -94,6 +97,34 @@ export default function ExperimentControls({
             disabled={busy || !isAccuracy}
             value={settings.seed}
             onChange={set("seed")}
+          />
+        </label>
+        <label className="flex flex-col gap-1">
+          Input resolution{" "}
+          {!isAccuracy && <span className="text-xs text-zinc-500">(accuracy only)</span>}
+          <select
+            className={inputClass}
+            disabled={busy || !isAccuracy}
+            value={settings.resolution}
+            onChange={set("resolution")}
+          >
+            {[96, 128, 160, 224].map((r) => (
+              <option key={r} value={r}>
+                {r}x{r}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label className="flex flex-col gap-1">
+          Warm-up inferences{" "}
+          {isAccuracy && <span className="text-xs text-zinc-500">(latency/energy only)</span>}
+          <input
+            type="number"
+            min={0}
+            className={inputClass}
+            disabled={busy || isAccuracy}
+            value={settings.warmup}
+            onChange={set("warmup")}
           />
         </label>
         <label className="flex flex-col gap-1">

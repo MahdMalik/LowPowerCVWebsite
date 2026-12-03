@@ -1,0 +1,63 @@
+{
+  "modelType": "prettyboyv3",
+  "experimentType": "accuracy",
+  "evaluationSetSeed": 0,
+  "inputResolution": 224,
+  "numImages": 1,
+  "sessions": [
+    {
+      "session": 1,
+      "startedAt": "2026-12-03T19:21:55.213Z",
+      "endedAt": "2026-12-03T19:22:00.193Z",
+      "endReason": "complete",
+      "data": [
+        {
+          "imageIndex": 1802,
+          "mnae": null
+        }
+      ],
+      "summary": {
+        "n": 1,
+        "failed": 1,
+        "mnaePercent": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "p50": null,
+          "p90": null,
+          "p99": null
+        }
+      }
+    }
+  ],
+  "summary": {
+    "sessions": 1,
+    "n": 1,
+    "failed": 1,
+    "mnaePercent": {
+      "n": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "max": null,
+      "p50": null,
+      "p90": null,
+      "p99": null
+    },
+    "betweenSessions": {
+      "mnaePercentMean": {
+        "n": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null,
+        "p50": null,
+        "p90": null,
+        "p99": null
+      }
+    }
+  },
+  "updatedAt": "2026-12-03T19:22:00.193Z"
+}
