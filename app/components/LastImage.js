@@ -7,7 +7,9 @@ import { decodeFrame, drawFrame } from "@/lib/image";
 const CANVAS_SIZE = 608;
 
 // Last picture received from the ESP32, drawn on a canvas.
-// image.kind is "raw" (camera capture only) or "annotated" (capture + keypoints).
+// image.kind is "raw" (camera capture only), "annotated" (capture + keypoints)
+// or "experiment" (evaluation image sent for an accuracy run, with the model's
+// keypoints and the ground truth).
 // Nothing is written to disk; each new image replaces the previous one.
 export default function LastImage({ image }) {
   const canvasRef = useRef(null);
@@ -24,7 +26,8 @@ export default function LastImage({ image }) {
           canvasRef.current,
           frame,
           image.dim,
-          image.kind === "annotated" ? image.keypoints : null,
+          image.kind === "raw" ? null : image.keypoints,
+          image.kind === "experiment" ? image.groundTruth : null,
         );
         setError(null);
       })
@@ -42,7 +45,9 @@ export default function LastImage({ image }) {
       ? `Camera capture (${image.dim}x${image.dim})`
       : image?.kind === "annotated"
         ? `Camera capture + keypoints (${image.dim}x${image.dim})`
-        : "None received";
+        : image?.kind === "experiment"
+          ? `Eval image #${image.imageIndex} · green = truth, red = model`
+          : "None received";
 
   return (
     <section className="flex flex-col border border-zinc-400 dark:border-zinc-600">

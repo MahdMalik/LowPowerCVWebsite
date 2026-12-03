@@ -1,7 +1,8 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { EspSocket, DEFAULT_ESP_URL, MsgTypeName } from "@/lib/socket";
+import { ExperimentRunner } from "@/lib/experiment";
 import EspSerialLog from "./EspSerialLog";
 import WebsiteSerialLog from "./WebsiteSerialLog";
 import LastImage from "./LastImage";
@@ -21,6 +22,16 @@ function describeIncoming(msg) {
       return `CAMERA_FRAME  dim=${msg.dim}x${msg.dim}  bytes=${msg.bytes?.length ?? 0}`;
     case "modelInference":
       return `MODEL_INFERENCE  dim=${msg.dim}x${msg.dim}  bytes=${msg.bytes?.length ?? 0}  keypoints=${msg.keypoints?.length ?? 0}`;
+    case "inferenceResult":
+      return `INFERENCE_RESULT  keypoints=${msg.keypoints?.length ?? 0}`;
+    case "startIdleEnd":
+      return `START_IDLE_END  avgPower=${msg.avgPower}  energy=${msg.energy}`;
+    case "finalIdleEnd":
+      return `FINAL_IDLE_END  avgPower=${msg.avgPower}  energy=${msg.energy}`;
+    case "latencyEnergyResult":
+      return msg.idle
+        ? `LATENCY_ENERGY_RESULT  idle (discarded)`
+        : `LATENCY_ENERGY_RESULT  inf=${msg.modelInference}ms  pwr=${msg.avgPower}  nrg=${msg.energyUsed}  pre=${msg.preprocessingTime}ms  fps=${msg.cameraSnapshotFps}`;
     case "decodeError":
       return `could not decode message: ${msg.error}`;
     default:
@@ -36,6 +47,10 @@ export default function Dashboard() {
   const [lastImage, setLastImage] = useState(null);
   const espRef = useRef(null);
 
+  // Experiment state lives outside React; the UI just subscribes to it.
+  const [runner] = useState(() => new ExperimentRunner());
+  const exp = useSyncExternalStore(runner.subscribe, runner.getState, runner.getState);
+
   // ESP log entries are objects ({ kind, text, time, level? }); EspSerialLog formats them.
   const addEspEntry = useCallback(
     (entry) => setEspLogs((prev) => [...prev.slice(-(MAX_ESP_LOGS - 1)), entry]),
@@ -48,7 +63,10 @@ export default function Dashboard() {
 
   useEffect(() => {
     const esp = new EspSocket(DEFAULT_ESP_URL, {
-      onStatus: setStatus,
+      onStatus: (s) => {
+        setStatus(s);
+        if (s === "disconnected") runner.handleDisconnect();
+      },
       onLog: addWebsiteLog,
       onSent: (obj) => addWebsiteLog(`sent ${MsgTypeName[obj.t] ?? obj.t}`),
       onMessage: (msg) => {
@@ -57,6 +75,7 @@ export default function Dashboard() {
           return;
         }
         addEspEntry({ kind: "msg", text: describeIncoming(msg), time: Date.now() });
+        if (runner.handleMessage(msg)) return;
         if (msg.type === "cameraFrame") {
           setLastImage({ kind: "raw", dim: msg.dim, bytes: msg.bytes });
         } else if (msg.type === "modelInference") {
@@ -70,9 +89,13 @@ export default function Dashboard() {
       },
     });
     espRef.current = esp;
+    runner.attach(esp, {
+      log: addWebsiteLog,
+      onImage: (img) => setLastImage({ kind: "experiment", ...img }),
+    });
     esp.connect();
     return () => esp.close();
-  }, [addEspEntry, addWebsiteLog]);
+  }, [addEspEntry, addWebsiteLog, runner]);
 
   return (
     <main className="mx-auto flex w-full max-w-6xl flex-col gap-4 p-4">
@@ -102,6 +125,9 @@ export default function Dashboard() {
       </div>
       <ExperimentControls
         connected={status === "connected"}
+        exp={exp}
+        onBegin={(settings) => runner.begin(settings)}
+        onEnd={() => runner.end()}
         onCaptureFrame={() => espRef.current?.requestCameraFrame()}
         onCaptureInference={() => espRef.current?.requestModelInference()}
       />
