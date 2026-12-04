@@ -1,5 +1,5 @@
 {
-  "modelType": "benchmark_int8",
+  "modelType": "baseline_int8",
   "experimentType": "accuracy",
   "evaluationSetSeed": 6767,
   "inputResolution": 224,

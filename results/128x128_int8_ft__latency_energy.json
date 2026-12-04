@@ -1,0 +1,3533 @@
+{
+  "modelType": "128x128_int8_ft",
+  "experimentType": "latency_energy",
+  "numImages": 400,
+  "sessions": [
+    {
+      "session": 1,
+      "startedAt": "2026-12-04T21:11:04.611Z",
+      "endedAt": "2026-12-04T21:15:17.054Z",
+      "endReason": "checkpoint reached; append to continue",
+      "target": 200,
+      "data": [
+        {
+          "modelInference": 890.094970703125,
+          "avgPower": 503.0616760253906,
+          "energyUsed": 447.7554016113281,
+          "preprocessingTime": 16.898000717163086,
+          "cameraSnapshotFps": 15.39479923248291
+        },
+        {
+          "modelInference": 941.97998046875,
+          "avgPower": 516.9459838867188,
+          "energyUsed": 490.6189270019531,
+          "preprocessingTime": 17.051000595092773,
+          "cameraSnapshotFps": 15.39314079284668
+        },
+        {
+          "modelInference": 900.7379760742188,
+          "avgPower": 505.417236328125,
+          "energyUsed": 455.1675720214844,
+          "preprocessingTime": 16.78700065612793,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 907.083984375,
+          "avgPower": 519.1607666015625,
+          "energyUsed": 470.8033752441406,
+          "preprocessingTime": 16.80299949645996,
+          "cameraSnapshotFps": 15.392192840576172
+        },
+        {
+          "modelInference": 889.0189819335938,
+          "avgPower": 502.3245849609375,
+          "energyUsed": 446.5972900390625,
+          "preprocessingTime": 16.81599998474121,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 920.8070068359375,
+          "avgPower": 510.7681884765625,
+          "energyUsed": 471.4726867675781,
+          "preprocessingTime": 16.783000946044922,
+          "cameraSnapshotFps": 15.388876914978027
+        },
+        {
+          "modelInference": 892.7860107421875,
+          "avgPower": 505.7109375,
+          "energyUsed": 451.73675537109375,
+          "preprocessingTime": 16.785999298095703,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 908.9710083007812,
+          "avgPower": 515.3931274414062,
+          "energyUsed": 467.993408203125,
+          "preprocessingTime": 16.763999938964844,
+          "cameraSnapshotFps": 15.391956329345703
+        },
+        {
+          "modelInference": 918.0449829101562,
+          "avgPower": 585.7606201171875,
+          "energyUsed": 537.5855712890625,
+          "preprocessingTime": 16.76799964904785,
+          "cameraSnapshotFps": 15.362162590026855
+        },
+        {
+          "modelInference": 891.0150146484375,
+          "avgPower": 510.31646728515625,
+          "energyUsed": 454.5994873046875,
+          "preprocessingTime": 16.621999740600586,
+          "cameraSnapshotFps": 15.38769245147705
+        },
+        {
+          "modelInference": 929.77099609375,
+          "avgPower": 510.1612854003906,
+          "energyUsed": 475.6136779785156,
+          "preprocessingTime": 16.7450008392334,
+          "cameraSnapshotFps": 15.39314079284668
+        },
+        {
+          "modelInference": 909.5089721679688,
+          "avgPower": 511.4217834472656,
+          "energyUsed": 465.3179626464844,
+          "preprocessingTime": 16.746000289916992,
+          "cameraSnapshotFps": 15.387219429016113
+        },
+        {
+          "modelInference": 936.7310180664062,
+          "avgPower": 511.94720458984375,
+          "energyUsed": 480.319580078125,
+          "preprocessingTime": 16.961000442504883,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 889.6699829101562,
+          "avgPower": 506.6026306152344,
+          "energyUsed": 450.6590576171875,
+          "preprocessingTime": 16.868999481201172,
+          "cameraSnapshotFps": 15.39124584197998
+        },
+        {
+          "modelInference": 890.6539916992188,
+          "avgPower": 508.0284729003906,
+          "energyUsed": 452.498779296875,
+          "preprocessingTime": 16.86199951171875,
+          "cameraSnapshotFps": 15.389823913574219
+        },
+        {
+          "modelInference": 900.9829711914062,
+          "avgPower": 509.754150390625,
+          "energyUsed": 459.49871826171875,
+          "preprocessingTime": 16.756000518798828,
+          "cameraSnapshotFps": 15.400252342224121
+        },
+        {
+          "modelInference": 901.9290161132812,
+          "avgPower": 515.7779541015625,
+          "energyUsed": 465.10906982421875,
+          "preprocessingTime": 16.756999969482422,
+          "cameraSnapshotFps": 15.39764404296875
+        },
+        {
+          "modelInference": 904.989013671875,
+          "avgPower": 508.20404052734375,
+          "energyUsed": 460.6953125,
+          "preprocessingTime": 19.450000762939453,
+          "cameraSnapshotFps": 15.392430305480957
+        },
+        {
+          "modelInference": 899.843994140625,
+          "avgPower": 516.683837890625,
+          "energyUsed": 465.1929931640625,
+          "preprocessingTime": 16.972000122070312,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 893.5549926757812,
+          "avgPower": 513.234619140625,
+          "energyUsed": 458.19097900390625,
+          "preprocessingTime": 16.854000091552734,
+          "cameraSnapshotFps": 15.395984649658203
+        },
+        {
+          "modelInference": 919.47900390625,
+          "avgPower": 511.607666015625,
+          "energyUsed": 470.3762512207031,
+          "preprocessingTime": 16.759000778198242,
+          "cameraSnapshotFps": 15.394325256347656
+        },
+        {
+          "modelInference": 911.4559936523438,
+          "avgPower": 515.9164428710938,
+          "energyUsed": 470.373779296875,
+          "preprocessingTime": 16.77400016784668,
+          "cameraSnapshotFps": 15.39148235321045
+        },
+        {
+          "modelInference": 901.0050048828125,
+          "avgPower": 511.15399169921875,
+          "energyUsed": 461.4848327636719,
+          "preprocessingTime": 16.861000061035156,
+          "cameraSnapshotFps": 15.388402938842773
+        },
+        {
+          "modelInference": 896.1680297851562,
+          "avgPower": 507.9619140625,
+          "energyUsed": 455.3016662597656,
+          "preprocessingTime": 16.861000061035156,
+          "cameraSnapshotFps": 15.38958740234375
+        },
+        {
+          "modelInference": 889.47998046875,
+          "avgPower": 503.8614501953125,
+          "energyUsed": 448.1255798339844,
+          "preprocessingTime": 16.89299964904785,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 929.8660278320312,
+          "avgPower": 514.5225830078125,
+          "energyUsed": 479.50140380859375,
+          "preprocessingTime": 16.857999801635742,
+          "cameraSnapshotFps": 15.388640403747559
+        },
+        {
+          "modelInference": 893.4140014648438,
+          "avgPower": 511.00518798828125,
+          "energyUsed": 456.4735107421875,
+          "preprocessingTime": 16.860000610351562,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 899.0750122070312,
+          "avgPower": 510.2261657714844,
+          "energyUsed": 458.8552551269531,
+          "preprocessingTime": 16.764999389648438,
+          "cameraSnapshotFps": 15.392430305480957
+        },
+        {
+          "modelInference": 896.0789794921875,
+          "avgPower": 517.54345703125,
+          "energyUsed": 463.68060302734375,
+          "preprocessingTime": 16.764999389648438,
+          "cameraSnapshotFps": 15.393614768981934
+        },
+        {
+          "modelInference": 890.93798828125,
+          "avgPower": 514.476318359375,
+          "energyUsed": 458.4126892089844,
+          "preprocessingTime": 16.871000289916992,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 900.2169799804688,
+          "avgPower": 510.35418701171875,
+          "energyUsed": 459.6374206542969,
+          "preprocessingTime": 16.77400016784668,
+          "cameraSnapshotFps": 15.389350891113281
+        },
+        {
+          "modelInference": 902.5910034179688,
+          "avgPower": 511.1729736328125,
+          "energyUsed": 461.7613525390625,
+          "preprocessingTime": 17.42099952697754,
+          "cameraSnapshotFps": 15.351314544677734
+        },
+        {
+          "modelInference": 906.5689697265625,
+          "avgPower": 526.1314697265625,
+          "energyUsed": 477.8891296386719,
+          "preprocessingTime": 16.759000778198242,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 897.0180053710938,
+          "avgPower": 511.8382263183594,
+          "energyUsed": 459.2120666503906,
+          "preprocessingTime": 16.863000869750977,
+          "cameraSnapshotFps": 15.394088745117188
+        },
+        {
+          "modelInference": 898.3670043945312,
+          "avgPower": 507.9562683105469,
+          "energyUsed": 456.4981384277344,
+          "preprocessingTime": 16.854999542236328,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 903.8740234375,
+          "avgPower": 508.1815490722656,
+          "energyUsed": 459.2483215332031,
+          "preprocessingTime": 16.773000717163086,
+          "cameraSnapshotFps": 15.399540901184082
+        },
+        {
+          "modelInference": 890.6290283203125,
+          "avgPower": 504.0414733886719,
+          "energyUsed": 448.9538269042969,
+          "preprocessingTime": 16.941999435424805,
+          "cameraSnapshotFps": 15.398829460144043
+        },
+        {
+          "modelInference": 895.9920043945312,
+          "avgPower": 504.0746765136719,
+          "energyUsed": 451.4324035644531,
+          "preprocessingTime": 16.864999771118164,
+          "cameraSnapshotFps": 15.400489807128906
+        },
+        {
+          "modelInference": 889.9719848632812,
+          "avgPower": 505.84332275390625,
+          "energyUsed": 450.1556091308594,
+          "preprocessingTime": 16.773000717163086,
+          "cameraSnapshotFps": 15.393377304077148
+        },
+        {
+          "modelInference": 891.81298828125,
+          "avgPower": 510.255615234375,
+          "energyUsed": 455.09930419921875,
+          "preprocessingTime": 16.868000030517578,
+          "cameraSnapshotFps": 15.395036697387695
+        },
+        {
+          "modelInference": 924.8790283203125,
+          "avgPower": 513.4791259765625,
+          "energyUsed": 474.8328552246094,
+          "preprocessingTime": 16.87299919128418,
+          "cameraSnapshotFps": 15.39148235321045
+        },
+        {
+          "modelInference": 910.1099853515625,
+          "avgPower": 508.6307373046875,
+          "energyUsed": 463.2975769042969,
+          "preprocessingTime": 16.76300048828125,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 891.239013671875,
+          "avgPower": 514.3690185546875,
+          "energyUsed": 458.4655456542969,
+          "preprocessingTime": 16.759000778198242,
+          "cameraSnapshotFps": 15.393851280212402
+        },
+        {
+          "modelInference": 890.8989868164062,
+          "avgPower": 511.8484191894531,
+          "energyUsed": 456.00384521484375,
+          "preprocessingTime": 16.864999771118164,
+          "cameraSnapshotFps": 15.389350891113281
+        },
+        {
+          "modelInference": 889.9959716796875,
+          "avgPower": 504.36895751953125,
+          "energyUsed": 448.948486328125,
+          "preprocessingTime": 16.857999801635742,
+          "cameraSnapshotFps": 15.396222114562988
+        },
+        {
+          "modelInference": 911.947998046875,
+          "avgPower": 510.37969970703125,
+          "energyUsed": 467.7942199707031,
+          "preprocessingTime": 17.43000030517578,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 908.9080200195312,
+          "avgPower": 505.64251708984375,
+          "energyUsed": 459.3305358886719,
+          "preprocessingTime": 19.965999603271484,
+          "cameraSnapshotFps": 15.38958740234375
+        },
+        {
+          "modelInference": 917.93701171875,
+          "avgPower": 507.0855407714844,
+          "energyUsed": 467.9559326171875,
+          "preprocessingTime": 16.770000457763672,
+          "cameraSnapshotFps": 15.392430305480957
+        },
+        {
+          "modelInference": 897.8839721679688,
+          "avgPower": 517.52685546875,
+          "energyUsed": 464.6578063964844,
+          "preprocessingTime": 17.301000595092773,
+          "cameraSnapshotFps": 15.49594783782959
+        },
+        {
+          "modelInference": 905.9769897460938,
+          "avgPower": 518.571533203125,
+          "energyUsed": 469.97601318359375,
+          "preprocessingTime": 16.784000396728516,
+          "cameraSnapshotFps": 15.398355484008789
+        },
+        {
+          "modelInference": 897.0120239257812,
+          "avgPower": 506.2135314941406,
+          "energyUsed": 454.0793762207031,
+          "preprocessingTime": 17.014999389648438,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 913.2080078125,
+          "avgPower": 517.5569458007812,
+          "energyUsed": 475.73748779296875,
+          "preprocessingTime": 16.8799991607666,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 901.5239868164062,
+          "avgPower": 528.98974609375,
+          "energyUsed": 477.5692443847656,
+          "preprocessingTime": 16.823999404907227,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 892.6690063476562,
+          "avgPower": 519.0205078125,
+          "energyUsed": 463.4489440917969,
+          "preprocessingTime": 16.791000366210938,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 889.5659790039062,
+          "avgPower": 507.209716796875,
+          "energyUsed": 451.16912841796875,
+          "preprocessingTime": 16.760000228881836,
+          "cameraSnapshotFps": 15.39148235321045
+        },
+        {
+          "modelInference": 903.4990234375,
+          "avgPower": 513.8302612304688,
+          "energyUsed": 463.9646301269531,
+          "preprocessingTime": 16.743999481201172,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 895.0449829101562,
+          "avgPower": 509.5275573730469,
+          "energyUsed": 455.7257995605469,
+          "preprocessingTime": 17.274999618530273,
+          "cameraSnapshotFps": 15.388640403747559
+        },
+        {
+          "modelInference": 887.927978515625,
+          "avgPower": 504.92962646484375,
+          "energyUsed": 448.37261962890625,
+          "preprocessingTime": 16.892000198364258,
+          "cameraSnapshotFps": 15.395273208618164
+        },
+        {
+          "modelInference": 905.906982421875,
+          "avgPower": 511.379638671875,
+          "energyUsed": 463.42431640625,
+          "preprocessingTime": 16.969999313354492,
+          "cameraSnapshotFps": 15.388402938842773
+        },
+        {
+          "modelInference": 911.6729736328125,
+          "avgPower": 512.3118896484375,
+          "energyUsed": 467.16168212890625,
+          "preprocessingTime": 16.871000289916992,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 905.2550048828125,
+          "avgPower": 532.1981201171875,
+          "energyUsed": 482.1019592285156,
+          "preprocessingTime": 16.900999069213867,
+          "cameraSnapshotFps": 15.394088745117188
+        },
+        {
+          "modelInference": 890.4190063476562,
+          "avgPower": 506.18768310546875,
+          "energyUsed": 450.6950378417969,
+          "preprocessingTime": 16.76300048828125,
+          "cameraSnapshotFps": 15.388166427612305
+        },
+        {
+          "modelInference": 889.1079711914062,
+          "avgPower": 508.3811950683594,
+          "energyUsed": 452.1024169921875,
+          "preprocessingTime": 17.32200050354004,
+          "cameraSnapshotFps": 15.39148235321045
+        },
+        {
+          "modelInference": 891.3709716796875,
+          "avgPower": 509.4068908691406,
+          "energyUsed": 454.0168762207031,
+          "preprocessingTime": 25.33099937438965,
+          "cameraSnapshotFps": 15.389350891113281
+        },
+        {
+          "modelInference": 897.051025390625,
+          "avgPower": 519.804443359375,
+          "energyUsed": 466.10186767578125,
+          "preprocessingTime": 16.864999771118164,
+          "cameraSnapshotFps": 15.382012367248535
+        },
+        {
+          "modelInference": 928.7979736328125,
+          "avgPower": 515.8766479492188,
+          "energyUsed": 480.03350830078125,
+          "preprocessingTime": 16.770999908447266,
+          "cameraSnapshotFps": 15.397170066833496
+        },
+        {
+          "modelInference": 928.0139770507812,
+          "avgPower": 510.8311767578125,
+          "energyUsed": 473.8245849609375,
+          "preprocessingTime": 16.858999252319336,
+          "cameraSnapshotFps": 15.392666816711426
+        },
+        {
+          "modelInference": 910.9359741210938,
+          "avgPower": 522.3614501953125,
+          "energyUsed": 475.7299499511719,
+          "preprocessingTime": 16.89900016784668,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 930.8690185546875,
+          "avgPower": 511.558837890625,
+          "energyUsed": 477.1217346191406,
+          "preprocessingTime": 21.260000228881836,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 899.7349853515625,
+          "avgPower": 514.0632934570312,
+          "energyUsed": 462.28375244140625,
+          "preprocessingTime": 16.83799934387207,
+          "cameraSnapshotFps": 15.393614768981934
+        },
+        {
+          "modelInference": 904.573974609375,
+          "avgPower": 516.3917236328125,
+          "energyUsed": 467.3303527832031,
+          "preprocessingTime": 16.989999771118164,
+          "cameraSnapshotFps": 15.387929916381836
+        },
+        {
+          "modelInference": 889.8729858398438,
+          "avgPower": 507.3738098144531,
+          "energyUsed": 451.3191223144531,
+          "preprocessingTime": 16.868999481201172,
+          "cameraSnapshotFps": 15.386982917785645
+        },
+        {
+          "modelInference": 890.1920166015625,
+          "avgPower": 506.0621337890625,
+          "energyUsed": 450.3415832519531,
+          "preprocessingTime": 16.863000869750977,
+          "cameraSnapshotFps": 15.392666816711426
+        },
+        {
+          "modelInference": 913.4829711914062,
+          "avgPower": 512.3938598632812,
+          "energyUsed": 468.3076171875,
+          "preprocessingTime": 17.30900001525879,
+          "cameraSnapshotFps": 15.394325256347656
+        },
+        {
+          "modelInference": 891.0869750976562,
+          "avgPower": 509.614990234375,
+          "energyUsed": 454.2391662597656,
+          "preprocessingTime": 16.753999710083008,
+          "cameraSnapshotFps": 15.395984649658203
+        },
+        {
+          "modelInference": 890.8920288085938,
+          "avgPower": 503.8775939941406,
+          "energyUsed": 448.8752136230469,
+          "preprocessingTime": 16.85700035095215,
+          "cameraSnapshotFps": 15.39148235321045
+        },
+        {
+          "modelInference": 892.5269775390625,
+          "avgPower": 528.5059814453125,
+          "energyUsed": 471.8031005859375,
+          "preprocessingTime": 16.75,
+          "cameraSnapshotFps": 15.382485389709473
+        },
+        {
+          "modelInference": 891.4149780273438,
+          "avgPower": 508.88153076171875,
+          "energyUsed": 453.55767822265625,
+          "preprocessingTime": 17.19700050354004,
+          "cameraSnapshotFps": 15.389113426208496
+        },
+        {
+          "modelInference": 903.0089721679688,
+          "avgPower": 508.7449951171875,
+          "energyUsed": 459.47210693359375,
+          "preprocessingTime": 16.768999099731445,
+          "cameraSnapshotFps": 15.391956329345703
+        },
+        {
+          "modelInference": 888.9530029296875,
+          "avgPower": 508.7344055175781,
+          "energyUsed": 452.23187255859375,
+          "preprocessingTime": 16.7549991607666,
+          "cameraSnapshotFps": 15.391956329345703
+        },
+        {
+          "modelInference": 899.2559814453125,
+          "avgPower": 512.6259765625,
+          "energyUsed": 460.8663024902344,
+          "preprocessingTime": 17.441999435424805,
+          "cameraSnapshotFps": 15.34778118133545
+        },
+        {
+          "modelInference": 889.916015625,
+          "avgPower": 509.6445007324219,
+          "energyUsed": 453.6086730957031,
+          "preprocessingTime": 16.85099983215332,
+          "cameraSnapshotFps": 15.38958740234375
+        },
+        {
+          "modelInference": 894.1339721679688,
+          "avgPower": 506.6839599609375,
+          "energyUsed": 453.3521728515625,
+          "preprocessingTime": 16.767000198364258,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 910.2490234375,
+          "avgPower": 519.941162109375,
+          "energyUsed": 473.3310546875,
+          "preprocessingTime": 16.763999938964844,
+          "cameraSnapshotFps": 15.392430305480957
+        },
+        {
+          "modelInference": 891.281005859375,
+          "avgPower": 519.1570434570312,
+          "energyUsed": 462.6396484375,
+          "preprocessingTime": 16.77199935913086,
+          "cameraSnapshotFps": 15.389823913574219
+        },
+        {
+          "modelInference": 893.52099609375,
+          "avgPower": 507.2494201660156,
+          "energyUsed": 453.5534362792969,
+          "preprocessingTime": 16.8700008392334,
+          "cameraSnapshotFps": 15.387929916381836
+        },
+        {
+          "modelInference": 905.02099609375,
+          "avgPower": 527.3937377929688,
+          "energyUsed": 476.81500244140625,
+          "preprocessingTime": 16.8700008392334,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 924.2969970703125,
+          "avgPower": 512.9886474609375,
+          "energyUsed": 474.60028076171875,
+          "preprocessingTime": 16.773000717163086,
+          "cameraSnapshotFps": 15.393614768981934
+        },
+        {
+          "modelInference": 889.6950073242188,
+          "avgPower": 507.34722900390625,
+          "energyUsed": 451.4782409667969,
+          "preprocessingTime": 16.868000030517578,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 905.3759765625,
+          "avgPower": 516.1702270507812,
+          "energyUsed": 466.8179931640625,
+          "preprocessingTime": 16.857999801635742,
+          "cameraSnapshotFps": 15.398592948913574
+        },
+        {
+          "modelInference": 902.656005859375,
+          "avgPower": 503.1453857421875,
+          "energyUsed": 454.35577392578125,
+          "preprocessingTime": 17.104000091552734,
+          "cameraSnapshotFps": 15.392666816711426
+        },
+        {
+          "modelInference": 908.8889770507812,
+          "avgPower": 516.3657836914062,
+          "energyUsed": 470.718994140625,
+          "preprocessingTime": 16.85700035095215,
+          "cameraSnapshotFps": 15.389823913574219
+        },
+        {
+          "modelInference": 889.5269775390625,
+          "avgPower": 507.4925842285156,
+          "energyUsed": 451.41387939453125,
+          "preprocessingTime": 16.763999938964844,
+          "cameraSnapshotFps": 15.388876914978027
+        },
+        {
+          "modelInference": 934.1110229492188,
+          "avgPower": 510.0030822753906,
+          "energyUsed": 478.1710205078125,
+          "preprocessingTime": 16.85700035095215,
+          "cameraSnapshotFps": 15.399304389953613
+        },
+        {
+          "modelInference": 952.3599853515625,
+          "avgPower": 516.670654296875,
+          "energyUsed": 494.73443603515625,
+          "preprocessingTime": 16.865999221801758,
+          "cameraSnapshotFps": 15.393377304077148
+        },
+        {
+          "modelInference": 933.0670166015625,
+          "avgPower": 531.2305908203125,
+          "energyUsed": 497.8993835449219,
+          "preprocessingTime": 16.775999069213867,
+          "cameraSnapshotFps": 15.396458625793457
+        },
+        {
+          "modelInference": 914.9420166015625,
+          "avgPower": 508.0997314453125,
+          "energyUsed": 465.50390625,
+          "preprocessingTime": 20.746000289916992,
+          "cameraSnapshotFps": 15.38958740234375
+        },
+        {
+          "modelInference": 893.5360107421875,
+          "avgPower": 504.4150695800781,
+          "energyUsed": 450.7067565917969,
+          "preprocessingTime": 37.21099853515625,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 897.0830078125,
+          "avgPower": 506.5760803222656,
+          "energyUsed": 455.0218200683594,
+          "preprocessingTime": 16.874000549316406,
+          "cameraSnapshotFps": 15.393377304077148
+        },
+        {
+          "modelInference": 890.833984375,
+          "avgPower": 507.3320007324219,
+          "energyUsed": 451.8472595214844,
+          "preprocessingTime": 17.389999389648438,
+          "cameraSnapshotFps": 15.39148235321045
+        },
+        {
+          "modelInference": 889.1110229492188,
+          "avgPower": 503.9153137207031,
+          "energyUsed": 447.7027282714844,
+          "preprocessingTime": 16.9689998626709,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 904.1630249023438,
+          "avgPower": 505.0166320800781,
+          "energyUsed": 457.2144775390625,
+          "preprocessingTime": 16.761999130249023,
+          "cameraSnapshotFps": 15.384852409362793
+        },
+        {
+          "modelInference": 926.0679931640625,
+          "avgPower": 508.189208984375,
+          "energyUsed": 472.5207824707031,
+          "preprocessingTime": 20.694000244140625,
+          "cameraSnapshotFps": 15.387455940246582
+        },
+        {
+          "modelInference": 909.9010009765625,
+          "avgPower": 507.2212829589844,
+          "energyUsed": 461.9461364746094,
+          "preprocessingTime": 16.761999130249023,
+          "cameraSnapshotFps": 15.393377304077148
+        },
+        {
+          "modelInference": 891.0759887695312,
+          "avgPower": 514.7108154296875,
+          "energyUsed": 458.6195983886719,
+          "preprocessingTime": 16.865999221801758,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 893.697021484375,
+          "avgPower": 510.24334716796875,
+          "energyUsed": 455.94805908203125,
+          "preprocessingTime": 16.851999282836914,
+          "cameraSnapshotFps": 15.383432388305664
+        },
+        {
+          "modelInference": 916.0250244140625,
+          "avgPower": 507.9225769042969,
+          "energyUsed": 475.9578552246094,
+          "preprocessingTime": 16.76799964904785,
+          "cameraSnapshotFps": 15.388640403747559
+        },
+        {
+          "modelInference": 916.9290161132812,
+          "avgPower": 518.5445556640625,
+          "energyUsed": 475.1919250488281,
+          "preprocessingTime": 17.663999557495117,
+          "cameraSnapshotFps": 15.38958740234375
+        },
+        {
+          "modelInference": 916.8880004882812,
+          "avgPower": 507.2026062011719,
+          "energyUsed": 466.8795471191406,
+          "preprocessingTime": 16.861000061035156,
+          "cameraSnapshotFps": 15.389113426208496
+        },
+        {
+          "modelInference": 907.2639770507812,
+          "avgPower": 504.1063232421875,
+          "energyUsed": 458.046875,
+          "preprocessingTime": 16.861000061035156,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 889.8579711914062,
+          "avgPower": 506.9906921386719,
+          "energyUsed": 451.1882629394531,
+          "preprocessingTime": 16.854999542236328,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 887.9390258789062,
+          "avgPower": 502.5467834472656,
+          "energyUsed": 446.20611572265625,
+          "preprocessingTime": 16.774999618530273,
+          "cameraSnapshotFps": 15.394088745117188
+        },
+        {
+          "modelInference": 890.5349731445312,
+          "avgPower": 506.7055358886719,
+          "energyUsed": 451.2052307128906,
+          "preprocessingTime": 16.85700035095215,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 894.0859985351562,
+          "avgPower": 505.50592041015625,
+          "energyUsed": 452.082763671875,
+          "preprocessingTime": 17.41699981689453,
+          "cameraSnapshotFps": 15.394325256347656
+        },
+        {
+          "modelInference": 898.8300170898438,
+          "avgPower": 510.0581970214844,
+          "energyUsed": 459.0195617675781,
+          "preprocessingTime": 16.860000610351562,
+          "cameraSnapshotFps": 15.398592948913574
+        },
+        {
+          "modelInference": 903.8270263671875,
+          "avgPower": 514.5133666992188,
+          "energyUsed": 465.77532958984375,
+          "preprocessingTime": 16.773000717163086,
+          "cameraSnapshotFps": 15.393614768981934
+        },
+        {
+          "modelInference": 891.010986328125,
+          "avgPower": 522.5752563476562,
+          "energyUsed": 465.5140075683594,
+          "preprocessingTime": 16.774999618530273,
+          "cameraSnapshotFps": 15.394088745117188
+        },
+        {
+          "modelInference": 891.8350219726562,
+          "avgPower": 505.2895202636719,
+          "energyUsed": 450.9061584472656,
+          "preprocessingTime": 18.62700080871582,
+          "cameraSnapshotFps": 15.39314079284668
+        },
+        {
+          "modelInference": 922.968017578125,
+          "avgPower": 515.6145629882812,
+          "energyUsed": 476.3768310546875,
+          "preprocessingTime": 16.746000289916992,
+          "cameraSnapshotFps": 15.388640403747559
+        },
+        {
+          "modelInference": 892.8300170898438,
+          "avgPower": 518.089111328125,
+          "energyUsed": 462.5612487792969,
+          "preprocessingTime": 16.865999221801758,
+          "cameraSnapshotFps": 15.394325256347656
+        },
+        {
+          "modelInference": 940.6580200195312,
+          "avgPower": 525.5641479492188,
+          "energyUsed": 496.5948486328125,
+          "preprocessingTime": 16.773000717163086,
+          "cameraSnapshotFps": 15.394088745117188
+        },
+        {
+          "modelInference": 933.5040283203125,
+          "avgPower": 513.4279174804688,
+          "energyUsed": 479.9989929199219,
+          "preprocessingTime": 16.868999481201172,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 890.5659790039062,
+          "avgPower": 511.6729736328125,
+          "energyUsed": 455.7294006347656,
+          "preprocessingTime": 16.766000747680664,
+          "cameraSnapshotFps": 15.388876914978027
+        },
+        {
+          "modelInference": 893.9520263671875,
+          "avgPower": 506.6880187988281,
+          "energyUsed": 453.24639892578125,
+          "preprocessingTime": 16.860000610351562,
+          "cameraSnapshotFps": 15.392430305480957
+        },
+        {
+          "modelInference": 901.56298828125,
+          "avgPower": 508.16290283203125,
+          "energyUsed": 459.499267578125,
+          "preprocessingTime": 16.864999771118164,
+          "cameraSnapshotFps": 15.38958740234375
+        },
+        {
+          "modelInference": 889.1790161132812,
+          "avgPower": 507.9388427734375,
+          "energyUsed": 451.6546325683594,
+          "preprocessingTime": 16.864999771118164,
+          "cameraSnapshotFps": 15.38958740234375
+        },
+        {
+          "modelInference": 896.1799926757812,
+          "avgPower": 527.5589599609375,
+          "energyUsed": 472.9066162109375,
+          "preprocessingTime": 16.868999481201172,
+          "cameraSnapshotFps": 15.387455940246582
+        },
+        {
+          "modelInference": 900.4639892578125,
+          "avgPower": 511.4284973144531,
+          "energyUsed": 460.43463134765625,
+          "preprocessingTime": 16.87299919128418,
+          "cameraSnapshotFps": 15.392430305480957
+        },
+        {
+          "modelInference": 897.8109741210938,
+          "avgPower": 524.3914184570312,
+          "energyUsed": 470.6647033691406,
+          "preprocessingTime": 21.03499984741211,
+          "cameraSnapshotFps": 15.388640403747559
+        },
+        {
+          "modelInference": 895.843994140625,
+          "avgPower": 523.9088134765625,
+          "energyUsed": 470.0864562988281,
+          "preprocessingTime": 18.697999954223633,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 915.7100219726562,
+          "avgPower": 519.5152587890625,
+          "energyUsed": 476.2853088378906,
+          "preprocessingTime": 16.8700008392334,
+          "cameraSnapshotFps": 15.424005508422852
+        },
+        {
+          "modelInference": 889.9959716796875,
+          "avgPower": 507.9066162109375,
+          "energyUsed": 452.1108093261719,
+          "preprocessingTime": 16.863000869750977,
+          "cameraSnapshotFps": 15.393377304077148
+        },
+        {
+          "modelInference": 893.14501953125,
+          "avgPower": 520.6521606445312,
+          "energyUsed": 465.0943603515625,
+          "preprocessingTime": 16.756999969482422,
+          "cameraSnapshotFps": 15.389823913574219
+        },
+        {
+          "modelInference": 894.4130249023438,
+          "avgPower": 507.2664794921875,
+          "energyUsed": 453.60186767578125,
+          "preprocessingTime": 17.31999969482422,
+          "cameraSnapshotFps": 15.392666816711426
+        },
+        {
+          "modelInference": 903.843017578125,
+          "avgPower": 507.3431701660156,
+          "energyUsed": 458.3723449707031,
+          "preprocessingTime": 16.709999084472656,
+          "cameraSnapshotFps": 15.39124584197998
+        },
+        {
+          "modelInference": 890.0859985351562,
+          "avgPower": 503.7825927734375,
+          "energyUsed": 448.40380859375,
+          "preprocessingTime": 17.14900016784668,
+          "cameraSnapshotFps": 15.393851280212402
+        },
+        {
+          "modelInference": 891.5599975585938,
+          "avgPower": 526.2854614257812,
+          "energyUsed": 469.1781005859375,
+          "preprocessingTime": 16.861000061035156,
+          "cameraSnapshotFps": 15.39148235321045
+        },
+        {
+          "modelInference": 891.1199951171875,
+          "avgPower": 509.4345703125,
+          "energyUsed": 453.7809143066406,
+          "preprocessingTime": 16.78499984741211,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 917.5170288085938,
+          "avgPower": 524.4599609375,
+          "energyUsed": 481.45513916015625,
+          "preprocessingTime": 16.97599983215332,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 891.22802734375,
+          "avgPower": 514.4258422851562,
+          "energyUsed": 458.6312561035156,
+          "preprocessingTime": 16.770999908447266,
+          "cameraSnapshotFps": 15.38674545288086
+        },
+        {
+          "modelInference": 891.1019897460938,
+          "avgPower": 509.3514404296875,
+          "energyUsed": 453.9913024902344,
+          "preprocessingTime": 16.875,
+          "cameraSnapshotFps": 15.389350891113281
+        },
+        {
+          "modelInference": 917.719970703125,
+          "avgPower": 510.97430419921875,
+          "energyUsed": 470.66888427734375,
+          "preprocessingTime": 17.562000274658203,
+          "cameraSnapshotFps": 15.391956329345703
+        },
+        {
+          "modelInference": 916.2310180664062,
+          "avgPower": 513.4631958007812,
+          "energyUsed": 471.0167541503906,
+          "preprocessingTime": 16.770999908447266,
+          "cameraSnapshotFps": 15.392192840576172
+        },
+        {
+          "modelInference": 887.9719848632812,
+          "avgPower": 506.2823791503906,
+          "energyUsed": 449.56671142578125,
+          "preprocessingTime": 17.35300064086914,
+          "cameraSnapshotFps": 15.328959465026855
+        },
+        {
+          "modelInference": 942.051025390625,
+          "avgPower": 517.1212158203125,
+          "energyUsed": 491.6398620605469,
+          "preprocessingTime": 16.773000717163086,
+          "cameraSnapshotFps": 15.39148235321045
+        },
+        {
+          "modelInference": 907.3350219726562,
+          "avgPower": 518.0906982421875,
+          "energyUsed": 470.9540710449219,
+          "preprocessingTime": 17.542999267578125,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 892.6909790039062,
+          "avgPower": 521.4710083007812,
+          "energyUsed": 465.5695495605469,
+          "preprocessingTime": 16.875999450683594,
+          "cameraSnapshotFps": 15.38769245147705
+        },
+        {
+          "modelInference": 914.9979858398438,
+          "avgPower": 511.39984130859375,
+          "energyUsed": 468.3511047363281,
+          "preprocessingTime": 16.77400016784668,
+          "cameraSnapshotFps": 15.392904281616211
+        },
+        {
+          "modelInference": 964.5430297851562,
+          "avgPower": 519.8670043945312,
+          "energyUsed": 505.22015380859375,
+          "preprocessingTime": 17.645000457763672,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 908.4630126953125,
+          "avgPower": 509.74212646484375,
+          "energyUsed": 463.88140869140625,
+          "preprocessingTime": 17.05699920654297,
+          "cameraSnapshotFps": 15.38769245147705
+        },
+        {
+          "modelInference": 905.7230224609375,
+          "avgPower": 517.0420532226562,
+          "energyUsed": 468.542724609375,
+          "preprocessingTime": 19.09600067138672,
+          "cameraSnapshotFps": 15.39148235321045
+        },
+        {
+          "modelInference": 889.7949829101562,
+          "avgPower": 507.2716369628906,
+          "energyUsed": 451.3904724121094,
+          "preprocessingTime": 16.768999099731445,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 950.8319702148438,
+          "avgPower": 517.6300048828125,
+          "energyUsed": 494.27618408203125,
+          "preprocessingTime": 21.165000915527344,
+          "cameraSnapshotFps": 15.396932601928711
+        },
+        {
+          "modelInference": 890.5640258789062,
+          "avgPower": 508.20684814453125,
+          "energyUsed": 452.6050720214844,
+          "preprocessingTime": 16.950000762939453,
+          "cameraSnapshotFps": 15.39314079284668
+        },
+        {
+          "modelInference": 890.3380126953125,
+          "avgPower": 509.8026428222656,
+          "energyUsed": 454.0135498046875,
+          "preprocessingTime": 20.79400062561035,
+          "cameraSnapshotFps": 15.389823913574219
+        },
+        {
+          "modelInference": 980.85498046875,
+          "avgPower": 520.9493408203125,
+          "energyUsed": 513.6254272460938,
+          "preprocessingTime": 19.988000869750977,
+          "cameraSnapshotFps": 15.39479923248291
+        },
+        {
+          "modelInference": 950.8720092773438,
+          "avgPower": 524.999755859375,
+          "energyUsed": 500.85528564453125,
+          "preprocessingTime": 16.770000457763672,
+          "cameraSnapshotFps": 15.279305458068848
+        },
+        {
+          "modelInference": 905.8569946289062,
+          "avgPower": 528.7500610351562,
+          "energyUsed": 478.0753173828125,
+          "preprocessingTime": 18.525999069213867,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 947.9080200195312,
+          "avgPower": 521.0271606445312,
+          "energyUsed": 495.2626037597656,
+          "preprocessingTime": 16.854999542236328,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 899.8579711914062,
+          "avgPower": 510.728271484375,
+          "energyUsed": 459.5957336425781,
+          "preprocessingTime": 17.86400032043457,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 915.4600219726562,
+          "avgPower": 511.1819152832031,
+          "energyUsed": 468.0715637207031,
+          "preprocessingTime": 16.875999450683594,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 924.6790161132812,
+          "avgPower": 518.1549682617188,
+          "energyUsed": 481.6557312011719,
+          "preprocessingTime": 16.78499984741211,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 901.4409790039062,
+          "avgPower": 508.1559753417969,
+          "energyUsed": 458.3055725097656,
+          "preprocessingTime": 17.42300033569336,
+          "cameraSnapshotFps": 15.394562721252441
+        },
+        {
+          "modelInference": 903.6220092773438,
+          "avgPower": 511.5960388183594,
+          "energyUsed": 462.8875427246094,
+          "preprocessingTime": 16.777000427246094,
+          "cameraSnapshotFps": 15.389113426208496
+        },
+        {
+          "modelInference": 902.0150146484375,
+          "avgPower": 505.5051574707031,
+          "energyUsed": 456.594970703125,
+          "preprocessingTime": 16.875999450683594,
+          "cameraSnapshotFps": 15.392904281616211
+        },
+        {
+          "modelInference": 905.3569946289062,
+          "avgPower": 516.7315063476562,
+          "energyUsed": 468.46185302734375,
+          "preprocessingTime": 22.738000869750977,
+          "cameraSnapshotFps": 15.396932601928711
+        },
+        {
+          "modelInference": 890.9959716796875,
+          "avgPower": 506.0136413574219,
+          "energyUsed": 450.8544616699219,
+          "preprocessingTime": 16.857999801635742,
+          "cameraSnapshotFps": 15.396696090698242
+        },
+        {
+          "modelInference": 902.4019775390625,
+          "avgPower": 510.5564880371094,
+          "energyUsed": 460.634521484375,
+          "preprocessingTime": 17.33300018310547,
+          "cameraSnapshotFps": 15.391956329345703
+        },
+        {
+          "modelInference": 905.469970703125,
+          "avgPower": 508.73931884765625,
+          "energyUsed": 461.185302734375,
+          "preprocessingTime": 16.868000030517578,
+          "cameraSnapshotFps": 15.392192840576172
+        },
+        {
+          "modelInference": 914.9140014648438,
+          "avgPower": 530.0363159179688,
+          "energyUsed": 484.7763977050781,
+          "preprocessingTime": 16.761999130249023,
+          "cameraSnapshotFps": 15.392904281616211
+        },
+        {
+          "modelInference": 909.8690185546875,
+          "avgPower": 510.76458740234375,
+          "energyUsed": 465.68206787109375,
+          "preprocessingTime": 16.865999221801758,
+          "cameraSnapshotFps": 15.392192840576172
+        },
+        {
+          "modelInference": 945.2650146484375,
+          "avgPower": 515.4956665039062,
+          "energyUsed": 488.22607421875,
+          "preprocessingTime": 16.871999740600586,
+          "cameraSnapshotFps": 15.395984649658203
+        },
+        {
+          "modelInference": 889.4349975585938,
+          "avgPower": 513.131591796875,
+          "energyUsed": 456.3063659667969,
+          "preprocessingTime": 16.802000045776367,
+          "cameraSnapshotFps": 15.387929916381836
+        },
+        {
+          "modelInference": 896.6190185546875,
+          "avgPower": 510.71990966796875,
+          "energyUsed": 457.8495788574219,
+          "preprocessingTime": 16.881999969482422,
+          "cameraSnapshotFps": 15.383668899536133
+        },
+        {
+          "modelInference": 936.5900268554688,
+          "avgPower": 537.7697143554688,
+          "energyUsed": 503.9459228515625,
+          "preprocessingTime": 21.559999465942383,
+          "cameraSnapshotFps": 15.38958740234375
+        },
+        {
+          "modelInference": 935.2940063476562,
+          "avgPower": 532.2329711914062,
+          "energyUsed": 499.0987854003906,
+          "preprocessingTime": 16.893999099731445,
+          "cameraSnapshotFps": 15.388876914978027
+        },
+        {
+          "modelInference": 941.9810180664062,
+          "avgPower": 514.7838134765625,
+          "energyUsed": 485.1002197265625,
+          "preprocessingTime": 16.874000549316406,
+          "cameraSnapshotFps": 15.387929916381836
+        },
+        {
+          "modelInference": 907.1090087890625,
+          "avgPower": 511.21221923828125,
+          "energyUsed": 464.29071044921875,
+          "preprocessingTime": 17.003999710083008,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 928.8790283203125,
+          "avgPower": 519.8638916015625,
+          "energyUsed": 483.64501953125,
+          "preprocessingTime": 16.76099967956543,
+          "cameraSnapshotFps": 15.396696090698242
+        },
+        {
+          "modelInference": 889.85498046875,
+          "avgPower": 507.265625,
+          "energyUsed": 451.4588928222656,
+          "preprocessingTime": 16.86199951171875,
+          "cameraSnapshotFps": 15.394562721252441
+        },
+        {
+          "modelInference": 917.4320068359375,
+          "avgPower": 513.0317993164062,
+          "energyUsed": 470.7099914550781,
+          "preprocessingTime": 16.86400032043457,
+          "cameraSnapshotFps": 15.394088745117188
+        },
+        {
+          "modelInference": 920.5780029296875,
+          "avgPower": 536.7525634765625,
+          "energyUsed": 495.2397155761719,
+          "preprocessingTime": 17.08799934387207,
+          "cameraSnapshotFps": 15.379646301269531
+        },
+        {
+          "modelInference": 889.4429931640625,
+          "avgPower": 507.19158935546875,
+          "energyUsed": 450.989501953125,
+          "preprocessingTime": 16.777999877929688,
+          "cameraSnapshotFps": 15.397407531738281
+        },
+        {
+          "modelInference": 890.906982421875,
+          "avgPower": 508.0957336425781,
+          "energyUsed": 452.6142883300781,
+          "preprocessingTime": 17.065000534057617,
+          "cameraSnapshotFps": 15.39124584197998
+        },
+        {
+          "modelInference": 896.083984375,
+          "avgPower": 511.5452880859375,
+          "energyUsed": 458.5834045410156,
+          "preprocessingTime": 21.427000045776367,
+          "cameraSnapshotFps": 15.387929916381836
+        },
+        {
+          "modelInference": 889.9320068359375,
+          "avgPower": 510.6985168457031,
+          "energyUsed": 454.52630615234375,
+          "preprocessingTime": 18.31999969482422,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 904.4349975585938,
+          "avgPower": 508.12664794921875,
+          "energyUsed": 460.0325012207031,
+          "preprocessingTime": 16.8700008392334,
+          "cameraSnapshotFps": 15.395273208618164
+        },
+        {
+          "modelInference": 897.9149780273438,
+          "avgPower": 511.3927917480469,
+          "energyUsed": 459.51043701171875,
+          "preprocessingTime": 16.868999481201172,
+          "cameraSnapshotFps": 15.388876914978027
+        },
+        {
+          "modelInference": 889.551025390625,
+          "avgPower": 506.970458984375,
+          "energyUsed": 451.06024169921875,
+          "preprocessingTime": 16.77899932861328,
+          "cameraSnapshotFps": 15.388402938842773
+        },
+        {
+          "modelInference": 904.051025390625,
+          "avgPower": 513.4561767578125,
+          "energyUsed": 464.5556640625,
+          "preprocessingTime": 16.856000900268555,
+          "cameraSnapshotFps": 15.38958740234375
+        },
+        {
+          "modelInference": 903.9669799804688,
+          "avgPower": 512.5745239257812,
+          "energyUsed": 463.78448486328125,
+          "preprocessingTime": 16.770000457763672,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 890.3179931640625,
+          "avgPower": 515.5555419921875,
+          "energyUsed": 459.07611083984375,
+          "preprocessingTime": 16.86400032043457,
+          "cameraSnapshotFps": 15.392666816711426
+        },
+        {
+          "modelInference": 896.3499755859375,
+          "avgPower": 521.8928833007812,
+          "energyUsed": 467.66314697265625,
+          "preprocessingTime": 16.87700080871582,
+          "cameraSnapshotFps": 15.39124584197998
+        },
+        {
+          "modelInference": 924.3709716796875,
+          "avgPower": 525.9293212890625,
+          "energyUsed": 486.8899841308594,
+          "preprocessingTime": 17.520999908447266,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 898.6690063476562,
+          "avgPower": 513.7000732421875,
+          "energyUsed": 462.1799011230469,
+          "preprocessingTime": 16.868000030517578,
+          "cameraSnapshotFps": 15.389823913574219
+        },
+        {
+          "modelInference": 918.8170166015625,
+          "avgPower": 522.2704467773438,
+          "energyUsed": 481.407958984375,
+          "preprocessingTime": 21.242000579833984,
+          "cameraSnapshotFps": 15.395036697387695
+        },
+        {
+          "modelInference": 896.8519897460938,
+          "avgPower": 509.3075866699219,
+          "energyUsed": 456.7769775390625,
+          "preprocessingTime": 16.909000396728516,
+          "cameraSnapshotFps": 15.392430305480957
+        },
+        {
+          "modelInference": 900.8300170898438,
+          "avgPower": 512.0783081054688,
+          "energyUsed": 461.22589111328125,
+          "preprocessingTime": 17.148000717163086,
+          "cameraSnapshotFps": 15.391956329345703
+        },
+        {
+          "modelInference": 889.1389770507812,
+          "avgPower": 512.806396484375,
+          "energyUsed": 455.8929748535156,
+          "preprocessingTime": 16.714000701904297,
+          "cameraSnapshotFps": 15.39314079284668
+        },
+        {
+          "modelInference": 900.489990234375,
+          "avgPower": 508.6109924316406,
+          "energyUsed": 458.6006774902344,
+          "preprocessingTime": 16.773000717163086,
+          "cameraSnapshotFps": 15.39124584197998
+        }
+      ],
+      "startingIdlePower": 429.6114501953125,
+      "startingIdlePowerStd": 24.65177789288686,
+      "startingAvgEnergy": 361.0136657714844,
+      "startingAvgEnergyStd": 20.66282752859134,
+      "startingIdleSamples": 15,
+      "startingIdleData": [
+        {
+          "avgPower": 514.6605224609375,
+          "energyUsed": 431.9859924316406
+        },
+        {
+          "avgPower": 433.48504638671875,
+          "energyUsed": 365.1626281738281
+        },
+        {
+          "avgPower": 419.3385925292969,
+          "energyUsed": 351.6856689453125
+        },
+        {
+          "avgPower": 426.3807373046875,
+          "energyUsed": 358.6365966796875
+        },
+        {
+          "avgPower": 434.5043640136719,
+          "energyUsed": 364.7728576660156
+        },
+        {
+          "avgPower": 418.940673828125,
+          "energyUsed": 351.7509460449219
+        },
+        {
+          "avgPower": 416.96917724609375,
+          "energyUsed": 350.0341491699219
+        },
+        {
+          "avgPower": 415.265625,
+          "energyUsed": 348.4787292480469
+        },
+        {
+          "avgPower": 416.2518005371094,
+          "energyUsed": 350.16302490234375
+        },
+        {
+          "avgPower": 417.5854187011719,
+          "energyUsed": 350.4500732421875
+        },
+        {
+          "avgPower": 413.97149658203125,
+          "energyUsed": 347.3900146484375
+        },
+        {
+          "avgPower": 430.0234680175781,
+          "energyUsed": 362.06829833984375
+        },
+        {
+          "avgPower": 422.83526611328125,
+          "energyUsed": 356.5933532714844
+        },
+        {
+          "avgPower": 429.2257385253906,
+          "energyUsed": 360.8738098144531
+        },
+        {
+          "avgPower": 434.73382568359375,
+          "energyUsed": 365.1588439941406
+        }
+      ],
+      "endingIdlePower": 423.2969584147135,
+      "endingIdlePowerStd": 9.342901118525438,
+      "endingAvgEnergy": 355.27379557291664,
+      "endingAvgEnergyStd": 7.876632408926353,
+      "endingIdleSamples": 15,
+      "endingIdleData": [
+        {
+          "avgPower": 423.9425964355469,
+          "energyUsed": 355.6490478515625
+        },
+        {
+          "avgPower": 412.73748779296875,
+          "energyUsed": 346.3789978027344
+        },
+        {
+          "avgPower": 430.1492614746094,
+          "energyUsed": 361.0776062011719
+        },
+        {
+          "avgPower": 417.6659240722656,
+          "energyUsed": 350.693603515625
+        },
+        {
+          "avgPower": 444.63677978515625,
+          "energyUsed": 373.80474853515625
+        },
+        {
+          "avgPower": 423.212890625,
+          "energyUsed": 354.76422119140625
+        },
+        {
+          "avgPower": 417.3431091308594,
+          "energyUsed": 350.3654479980469
+        },
+        {
+          "avgPower": 413.2513122558594,
+          "energyUsed": 346.92266845703125
+        },
+        {
+          "avgPower": 421.4352111816406,
+          "energyUsed": 353.7048645019531
+        },
+        {
+          "avgPower": 413.5282287597656,
+          "energyUsed": 347.110107421875
+        },
+        {
+          "avgPower": 421.8015441894531,
+          "energyUsed": 353.9655456542969
+        },
+        {
+          "avgPower": 425.052734375,
+          "energyUsed": 356.4332275390625
+        },
+        {
+          "avgPower": 421.831787109375,
+          "energyUsed": 354.2506408691406
+        },
+        {
+          "avgPower": 421.4084167480469,
+          "energyUsed": 353.818115234375
+        },
+        {
+          "avgPower": 441.45709228515625,
+          "energyUsed": 370.1680908203125
+        }
+      ],
+      "warmupInferences": 2,
+      "warmupData": [
+        {
+          "modelInference": 924.8309936523438,
+          "avgPower": 513.5720825195312,
+          "energyUsed": 475.62286376953125,
+          "preprocessingTime": 16.823999404907227,
+          "cameraSnapshotFps": 15.393377304077148
+        },
+        {
+          "modelInference": 891.5590209960938,
+          "avgPower": 510.462890625,
+          "energyUsed": 455.2027587890625,
+          "preprocessingTime": 16.88800048828125,
+          "cameraSnapshotFps": 15.38650894165039
+        }
+      ],
+      "modelPeakMemoryKB": 505.8359375,
+      "summary": {
+        "n": 200,
+        "modelInferenceMs": {
+          "n": 200,
+          "mean": 904.9678390502929,
+          "std": 16.67355569113959,
+          "min": 887.927978515625,
+          "max": 980.85498046875,
+          "p50": 900.6139831542969,
+          "p75": 911.7417297363281,
+          "p90": 928.9682250976563,
+          "p99": 952.4818157958983
+        },
+        "preprocessingMs": {
+          "n": 200,
+          "mean": 17.356145000457765,
+          "std": 1.8551125381408071,
+          "min": 16.621999740600586,
+          "max": 37.21099853515625,
+          "p50": 16.864500045776367,
+          "p75": 16.97949981689453,
+          "p90": 17.90960025787353,
+          "p99": 22.76393085479734
+        },
+        "endToEndMs": {
+          "n": 200,
+          "mean": 922.3239840507507,
+          "std": 16.8923009978666,
+          "min": 904.7140254974365,
+          "max": 1000.842981338501,
+          "p50": 917.8024883270264,
+          "p75": 929.5555005073547,
+          "p90": 946.5368000030518,
+          "p99": 972.0988817214965
+        },
+        "energyPerInference": {
+          "n": 200,
+          "mean": 464.9439428710937,
+          "std": 14.11638955432953,
+          "min": 446.20611572265625,
+          "max": 537.5855712890625,
+          "p50": 461.6230926513672,
+          "p75": 470.84104919433594,
+          "p90": 481.7003540039062,
+          "p99": 505.3042065429687
+        },
+        "avgPowerPerInference": {
+          "n": 200,
+          "mean": 513.2115106201172,
+          "std": 8.664911035658617,
+          "min": 502.3245849609375,
+          "max": 585.7606201171875,
+          "p50": 511.1774444580078,
+          "p75": 516.6739501953125,
+          "p90": 522.7086120605469,
+          "p99": 536.7627349853516
+        },
+        "cameraSnapshotFps": {
+          "n": 200,
+          "mean": 15.390781774520875,
+          "std": 0.013210808404146497,
+          "min": 15.279305458068848,
+          "max": 15.49594783782959,
+          "p50": 15.39124584197998,
+          "p75": 15.393377304077148,
+          "p90": 15.395984649658203,
+          "p99": 15.400724964141846
+        },
+        "idleBaselinePower": 426.4542043050127,
+        "idleSamplePower": {
+          "n": 30,
+          "mean": 426.45420430501304,
+          "std": 18.596482252283312,
+          "min": 412.73748779296875,
+          "max": 514.6605224609375,
+          "p50": 421.81666564941406,
+          "p75": 429.82403564453125,
+          "p90": 435.40615234375,
+          "p99": 494.353637084961
+        },
+        "idleSampleEnergy": {
+          "n": 30,
+          "mean": 358.14373067220055,
+          "std": 15.639261754300534,
+          "min": 346.3789978027344,
+          "max": 431.9859924316406,
+          "p50": 354.10809326171875,
+          "p75": 361.0266571044922,
+          "p90": 365.6631744384766,
+          "p99": 415.1134317016602
+        },
+        "netEnergyPerInference": {
+          "n": 200,
+          "mean": 79.016603147274,
+          "std": 8.799017343805753,
+          "min": 67.47140748651901,
+          "max": 146.08142858590253,
+          "p50": 77.11358532137905,
+          "p75": 82.76817984140364,
+          "p90": 89.92603192190838,
+          "p99": 102.6741339596221
+        },
+        "netPowerPerInference": {
+          "n": 200,
+          "mean": 86.75730631510396,
+          "std": 8.664911035658617,
+          "min": 75.87038065592446,
+          "max": 159.30641581217446,
+          "p50": 84.72324015299478,
+          "p75": 90.21974589029946,
+          "p90": 96.25440775553383,
+          "p99": 110.30853068033852
+        },
+        "modelPeakMemoryKB": 505.8359375
+      }
+    },
+    {
+      "session": 2,
+      "startedAt": "2026-12-04T21:56:12.824Z",
+      "endedAt": "2026-12-04T22:00:20.731Z",
+      "endReason": "complete",
+      "target": 400,
+      "data": [
+        {
+          "modelInference": 891.3619995117188,
+          "avgPower": 505.7476501464844,
+          "energyUsed": 450.7127990722656,
+          "preprocessingTime": 17.298999786376953,
+          "cameraSnapshotFps": 15.389823913574219
+        },
+        {
+          "modelInference": 897.1389770507812,
+          "avgPower": 502.0366516113281,
+          "energyUsed": 450.21417236328125,
+          "preprocessingTime": 16.759000778198242,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 933.8350219726562,
+          "avgPower": 507.6933288574219,
+          "energyUsed": 477.9323425292969,
+          "preprocessingTime": 16.856000900268555,
+          "cameraSnapshotFps": 15.388402938842773
+        },
+        {
+          "modelInference": 893.458984375,
+          "avgPower": 507.0505676269531,
+          "energyUsed": 453.61944580078125,
+          "preprocessingTime": 23.121000289916992,
+          "cameraSnapshotFps": 15.392430305480957
+        },
+        {
+          "modelInference": 903.489990234375,
+          "avgPower": 515.55517578125,
+          "energyUsed": 467.02166748046875,
+          "preprocessingTime": 16.84600067138672,
+          "cameraSnapshotFps": 15.387929916381836
+        },
+        {
+          "modelInference": 904.8300170898438,
+          "avgPower": 513.9412231445312,
+          "energyUsed": 464.94915771484375,
+          "preprocessingTime": 16.844999313354492,
+          "cameraSnapshotFps": 15.3855619430542
+        },
+        {
+          "modelInference": 896.5399780273438,
+          "avgPower": 506.936279296875,
+          "energyUsed": 454.5498352050781,
+          "preprocessingTime": 16.84000015258789,
+          "cameraSnapshotFps": 15.392666816711426
+        },
+        {
+          "modelInference": 894.3049926757812,
+          "avgPower": 505.620849609375,
+          "energyUsed": 452.2320251464844,
+          "preprocessingTime": 20.003999710083008,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 896.885986328125,
+          "avgPower": 503.5755615234375,
+          "energyUsed": 451.7945556640625,
+          "preprocessingTime": 16.99799919128418,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 908.5859985351562,
+          "avgPower": 509.195556640625,
+          "energyUsed": 464.2297058105469,
+          "preprocessingTime": 16.753000259399414,
+          "cameraSnapshotFps": 15.38674545288086
+        },
+        {
+          "modelInference": 903.844970703125,
+          "avgPower": 503.7330017089844,
+          "energyUsed": 455.20404052734375,
+          "preprocessingTime": 17.128000259399414,
+          "cameraSnapshotFps": 15.392666816711426
+        },
+        {
+          "modelInference": 891.4550170898438,
+          "avgPower": 505.35565185546875,
+          "energyUsed": 450.56512451171875,
+          "preprocessingTime": 16.757999420166016,
+          "cameraSnapshotFps": 15.388876914978027
+        },
+        {
+          "modelInference": 916.8980102539062,
+          "avgPower": 519.8742065429688,
+          "energyUsed": 477.7484436035156,
+          "preprocessingTime": 16.738000869750977,
+          "cameraSnapshotFps": 15.393614768981934
+        },
+        {
+          "modelInference": 890.8909912109375,
+          "avgPower": 505.1869201660156,
+          "energyUsed": 450.33148193359375,
+          "preprocessingTime": 16.908000946044922,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 907.1259765625,
+          "avgPower": 505.4552001953125,
+          "energyUsed": 459.6905517578125,
+          "preprocessingTime": 16.7810001373291,
+          "cameraSnapshotFps": 15.387929916381836
+        },
+        {
+          "modelInference": 889.676025390625,
+          "avgPower": 501.009033203125,
+          "energyUsed": 445.7636413574219,
+          "preprocessingTime": 16.847000122070312,
+          "cameraSnapshotFps": 15.389350891113281
+        },
+        {
+          "modelInference": 891.7949829101562,
+          "avgPower": 504.7524719238281,
+          "energyUsed": 450.12139892578125,
+          "preprocessingTime": 16.844999313354492,
+          "cameraSnapshotFps": 15.392666816711426
+        },
+        {
+          "modelInference": 909.4500122070312,
+          "avgPower": 505.17559814453125,
+          "energyUsed": 459.65863037109375,
+          "preprocessingTime": 16.823999404907227,
+          "cameraSnapshotFps": 15.383668899536133
+        },
+        {
+          "modelInference": 889.9840087890625,
+          "avgPower": 513.720703125,
+          "energyUsed": 457.2178955078125,
+          "preprocessingTime": 16.75,
+          "cameraSnapshotFps": 15.39124584197998
+        },
+        {
+          "modelInference": 896.2449951171875,
+          "avgPower": 502.5640869140625,
+          "energyUsed": 450.9970703125,
+          "preprocessingTime": 16.764999389648438,
+          "cameraSnapshotFps": 15.397170066833496
+        },
+        {
+          "modelInference": 929.35498046875,
+          "avgPower": 507.97650146484375,
+          "energyUsed": 472.1708984375,
+          "preprocessingTime": 16.851999282836914,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 910.9749755859375,
+          "avgPower": 518.9149169921875,
+          "energyUsed": 473.15576171875,
+          "preprocessingTime": 16.773000717163086,
+          "cameraSnapshotFps": 15.392192840576172
+        },
+        {
+          "modelInference": 889.0830078125,
+          "avgPower": 502.28179931640625,
+          "energyUsed": 446.6239318847656,
+          "preprocessingTime": 17.08099937438965,
+          "cameraSnapshotFps": 15.388876914978027
+        },
+        {
+          "modelInference": 891.8670043945312,
+          "avgPower": 521.2490844726562,
+          "energyUsed": 464.95263671875,
+          "preprocessingTime": 16.83799934387207,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 909.2139892578125,
+          "avgPower": 509.3795166015625,
+          "energyUsed": 463.4473571777344,
+          "preprocessingTime": 16.844999313354492,
+          "cameraSnapshotFps": 15.38769245147705
+        },
+        {
+          "modelInference": 904.0399780273438,
+          "avgPower": 504.5510559082031,
+          "energyUsed": 456.9039611816406,
+          "preprocessingTime": 16.761999130249023,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 895.3359985351562,
+          "avgPower": 514.96630859375,
+          "energyUsed": 461.0400390625,
+          "preprocessingTime": 16.75,
+          "cameraSnapshotFps": 15.392192840576172
+        },
+        {
+          "modelInference": 895.8809814453125,
+          "avgPower": 507.3462219238281,
+          "energyUsed": 454.5517578125,
+          "preprocessingTime": 23.423999786376953,
+          "cameraSnapshotFps": 15.388876914978027
+        },
+        {
+          "modelInference": 901.8460083007812,
+          "avgPower": 508.07916259765625,
+          "energyUsed": 458.8529968261719,
+          "preprocessingTime": 17.549999237060547,
+          "cameraSnapshotFps": 15.384614944458008
+        },
+        {
+          "modelInference": 911.81201171875,
+          "avgPower": 527.5146484375,
+          "energyUsed": 481.9925231933594,
+          "preprocessingTime": 16.753000259399414,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 925.1240234375,
+          "avgPower": 503.59228515625,
+          "energyUsed": 466.6622619628906,
+          "preprocessingTime": 16.84600067138672,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 891.0070190429688,
+          "avgPower": 515.0711059570312,
+          "energyUsed": 458.86138916015625,
+          "preprocessingTime": 16.76300048828125,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 903.3920288085938,
+          "avgPower": 507.55499267578125,
+          "energyUsed": 459.1890869140625,
+          "preprocessingTime": 16.70199966430664,
+          "cameraSnapshotFps": 15.387219429016113
+        },
+        {
+          "modelInference": 898.1329956054688,
+          "avgPower": 517.2947998046875,
+          "energyUsed": 465.2644348144531,
+          "preprocessingTime": 16.85099983215332,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 894.8829956054688,
+          "avgPower": 505.9751281738281,
+          "energyUsed": 453.12176513671875,
+          "preprocessingTime": 16.854999542236328,
+          "cameraSnapshotFps": 15.393851280212402
+        },
+        {
+          "modelInference": 890.427978515625,
+          "avgPower": 506.71173095703125,
+          "energyUsed": 451.21588134765625,
+          "preprocessingTime": 16.7450008392334,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 918.8579711914062,
+          "avgPower": 509.1548767089844,
+          "energyUsed": 468.5628967285156,
+          "preprocessingTime": 16.742000579833984,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 900.8099975585938,
+          "avgPower": 507.097412109375,
+          "energyUsed": 457.2174377441406,
+          "preprocessingTime": 16.74799919128418,
+          "cameraSnapshotFps": 15.394562721252441
+        },
+        {
+          "modelInference": 903.8709716796875,
+          "avgPower": 505.1452941894531,
+          "energyUsed": 457.1050720214844,
+          "preprocessingTime": 16.851999282836914,
+          "cameraSnapshotFps": 15.388166427612305
+        },
+        {
+          "modelInference": 902.6859741210938,
+          "avgPower": 507.59423828125,
+          "energyUsed": 458.9163513183594,
+          "preprocessingTime": 16.841999053955078,
+          "cameraSnapshotFps": 15.387455940246582
+        },
+        {
+          "modelInference": 901.7969970703125,
+          "avgPower": 514.3349609375,
+          "energyUsed": 464.1033630371094,
+          "preprocessingTime": 20.645999908447266,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 898.2860107421875,
+          "avgPower": 505.92474365234375,
+          "energyUsed": 454.4559326171875,
+          "preprocessingTime": 16.986000061035156,
+          "cameraSnapshotFps": 15.391956329345703
+        },
+        {
+          "modelInference": 889.9639892578125,
+          "avgPower": 504.9224548339844,
+          "energyUsed": 449.4932556152344,
+          "preprocessingTime": 25.434999465942383,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 892.1160278320312,
+          "avgPower": 510.3572692871094,
+          "energyUsed": 455.4023742675781,
+          "preprocessingTime": 16.763999938964844,
+          "cameraSnapshotFps": 15.395036697387695
+        },
+        {
+          "modelInference": 897.510009765625,
+          "avgPower": 506.46612548828125,
+          "energyUsed": 454.5366516113281,
+          "preprocessingTime": 16.74799919128418,
+          "cameraSnapshotFps": 15.392192840576172
+        },
+        {
+          "modelInference": 912.39501953125,
+          "avgPower": 520.9160766601562,
+          "energyUsed": 475.42132568359375,
+          "preprocessingTime": 17.37700080871582,
+          "cameraSnapshotFps": 15.391956329345703
+        },
+        {
+          "modelInference": 904.0910034179688,
+          "avgPower": 515.7667846679688,
+          "energyUsed": 466.76141357421875,
+          "preprocessingTime": 16.8439998626709,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 952.5830078125,
+          "avgPower": 582.281005859375,
+          "energyUsed": 553.7570190429688,
+          "preprocessingTime": 16.743000030517578,
+          "cameraSnapshotFps": 15.387929916381836
+        },
+        {
+          "modelInference": 890.5609741210938,
+          "avgPower": 501.2996826171875,
+          "energyUsed": 446.28759765625,
+          "preprocessingTime": 16.836000442504883,
+          "cameraSnapshotFps": 15.396222114562988
+        },
+        {
+          "modelInference": 897.1430053710938,
+          "avgPower": 503.3104248046875,
+          "energyUsed": 451.4825134277344,
+          "preprocessingTime": 16.73900032043457,
+          "cameraSnapshotFps": 15.392904281616211
+        },
+        {
+          "modelInference": 916.7969970703125,
+          "avgPower": 509.1661682128906,
+          "energyUsed": 467.32330322265625,
+          "preprocessingTime": 16.841999053955078,
+          "cameraSnapshotFps": 15.389350891113281
+        },
+        {
+          "modelInference": 888.8519897460938,
+          "avgPower": 505.9715576171875,
+          "energyUsed": 449.7081298828125,
+          "preprocessingTime": 16.84000015258789,
+          "cameraSnapshotFps": 15.39314079284668
+        },
+        {
+          "modelInference": 888.947998046875,
+          "avgPower": 501.8037109375,
+          "energyUsed": 446.04840087890625,
+          "preprocessingTime": 16.780000686645508,
+          "cameraSnapshotFps": 15.389113426208496
+        },
+        {
+          "modelInference": 936.8900146484375,
+          "avgPower": 509.2243957519531,
+          "energyUsed": 478.38714599609375,
+          "preprocessingTime": 16.840999603271484,
+          "cameraSnapshotFps": 15.389350891113281
+        },
+        {
+          "modelInference": 890.8829956054688,
+          "avgPower": 502.5539855957031,
+          "energyUsed": 447.80865478515625,
+          "preprocessingTime": 16.738000869750977,
+          "cameraSnapshotFps": 15.392430305480957
+        },
+        {
+          "modelInference": 891.39599609375,
+          "avgPower": 508.5020751953125,
+          "energyUsed": 453.3310241699219,
+          "preprocessingTime": 16.739999771118164,
+          "cameraSnapshotFps": 15.39148235321045
+        },
+        {
+          "modelInference": 895.5670166015625,
+          "avgPower": 508.5307922363281,
+          "energyUsed": 455.937255859375,
+          "preprocessingTime": 16.753999710083008,
+          "cameraSnapshotFps": 15.392430305480957
+        },
+        {
+          "modelInference": 902.9539794921875,
+          "avgPower": 505.48992919921875,
+          "energyUsed": 457.2373046875,
+          "preprocessingTime": 17.0310001373291,
+          "cameraSnapshotFps": 15.395748138427734
+        },
+        {
+          "modelInference": 889.656982421875,
+          "avgPower": 502.1388244628906,
+          "energyUsed": 446.5877685546875,
+          "preprocessingTime": 17.04199981689453,
+          "cameraSnapshotFps": 15.399540901184082
+        },
+        {
+          "modelInference": 907.6329956054688,
+          "avgPower": 506.6391906738281,
+          "energyUsed": 460.4169616699219,
+          "preprocessingTime": 16.746999740600586,
+          "cameraSnapshotFps": 15.388876914978027
+        },
+        {
+          "modelInference": 907.4340209960938,
+          "avgPower": 502.66741943359375,
+          "energyUsed": 456.70269775390625,
+          "preprocessingTime": 16.7549991607666,
+          "cameraSnapshotFps": 15.391956329345703
+        },
+        {
+          "modelInference": 899.2479858398438,
+          "avgPower": 508.506103515625,
+          "energyUsed": 457.0393371582031,
+          "preprocessingTime": 17.204999923706055,
+          "cameraSnapshotFps": 15.389823913574219
+        },
+        {
+          "modelInference": 922.2080078125,
+          "avgPower": 513.2001953125,
+          "energyUsed": 473.3116149902344,
+          "preprocessingTime": 16.86400032043457,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 921.0700073242188,
+          "avgPower": 519.8515014648438,
+          "energyUsed": 478.614501953125,
+          "preprocessingTime": 18.750999450683594,
+          "cameraSnapshotFps": 15.383432388305664
+        },
+        {
+          "modelInference": 901.0189819335938,
+          "avgPower": 502.9446105957031,
+          "energyUsed": 453.344482421875,
+          "preprocessingTime": 16.836000442504883,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 951.2379760742188,
+          "avgPower": 703.1873779296875,
+          "energyUsed": 668.3441162109375,
+          "preprocessingTime": 16.75200080871582,
+          "cameraSnapshotFps": 15.389350891113281
+        },
+        {
+          "modelInference": 901.7650146484375,
+          "avgPower": 508.24285888671875,
+          "energyUsed": 458.2185363769531,
+          "preprocessingTime": 16.770000457763672,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 908.0380249023438,
+          "avgPower": 504.01654052734375,
+          "energyUsed": 458.4560546875,
+          "preprocessingTime": 16.74799919128418,
+          "cameraSnapshotFps": 15.349194526672363
+        },
+        {
+          "modelInference": 895.4559936523438,
+          "avgPower": 534.9193115234375,
+          "energyUsed": 478.7855224609375,
+          "preprocessingTime": 16.84600067138672,
+          "cameraSnapshotFps": 15.388166427612305
+        },
+        {
+          "modelInference": 894.9169921875,
+          "avgPower": 510.6553039550781,
+          "energyUsed": 456.72320556640625,
+          "preprocessingTime": 16.84000015258789,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 902.906005859375,
+          "avgPower": 507.90716552734375,
+          "energyUsed": 458.2149658203125,
+          "preprocessingTime": 16.746999740600586,
+          "cameraSnapshotFps": 15.388166427612305
+        },
+        {
+          "modelInference": 888.4970092773438,
+          "avgPower": 507.3482666015625,
+          "energyUsed": 450.5823974609375,
+          "preprocessingTime": 16.836999893188477,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 901.89599609375,
+          "avgPower": 505.8900451660156,
+          "energyUsed": 456.3036804199219,
+          "preprocessingTime": 16.781999588012695,
+          "cameraSnapshotFps": 15.388640403747559
+        },
+        {
+          "modelInference": 897.39599609375,
+          "avgPower": 511.1846923828125,
+          "energyUsed": 458.4271240234375,
+          "preprocessingTime": 16.843000411987305,
+          "cameraSnapshotFps": 15.348252296447754
+        },
+        {
+          "modelInference": 889.5239868164062,
+          "avgPower": 502.8174133300781,
+          "energyUsed": 447.1282653808594,
+          "preprocessingTime": 16.849000930786133,
+          "cameraSnapshotFps": 15.39314079284668
+        },
+        {
+          "modelInference": 898.8250122070312,
+          "avgPower": 503.82525634765625,
+          "energyUsed": 452.9420166015625,
+          "preprocessingTime": 16.756000518798828,
+          "cameraSnapshotFps": 15.39551067352295
+        },
+        {
+          "modelInference": 905.6699829101562,
+          "avgPower": 516.7100830078125,
+          "energyUsed": 468.26904296875,
+          "preprocessingTime": 16.72599983215332,
+          "cameraSnapshotFps": 15.38958740234375
+        },
+        {
+          "modelInference": 906.1199951171875,
+          "avgPower": 520.1971435546875,
+          "energyUsed": 471.2473449707031,
+          "preprocessingTime": 16.84600067138672,
+          "cameraSnapshotFps": 15.393377304077148
+        },
+        {
+          "modelInference": 910.8809814453125,
+          "avgPower": 508.072509765625,
+          "energyUsed": 463.584228515625,
+          "preprocessingTime": 21.363000869750977,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 893.56298828125,
+          "avgPower": 503.25,
+          "energyUsed": 449.5909118652344,
+          "preprocessingTime": 16.746999740600586,
+          "cameraSnapshotFps": 15.39148235321045
+        },
+        {
+          "modelInference": 921.864990234375,
+          "avgPower": 507.861083984375,
+          "energyUsed": 469.30828857421875,
+          "preprocessingTime": 16.756000518798828,
+          "cameraSnapshotFps": 15.39479923248291
+        },
+        {
+          "modelInference": 900.0969848632812,
+          "avgPower": 511.8178405761719,
+          "energyUsed": 460.70123291015625,
+          "preprocessingTime": 16.743999481201172,
+          "cameraSnapshotFps": 15.380355834960938
+        },
+        {
+          "modelInference": 918.9439697265625,
+          "avgPower": 508.75360107421875,
+          "energyUsed": 467.37103271484375,
+          "preprocessingTime": 16.75200080871582,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 909.6480102539062,
+          "avgPower": 507.3451843261719,
+          "energyUsed": 461.9308166503906,
+          "preprocessingTime": 16.833999633789062,
+          "cameraSnapshotFps": 15.387455940246582
+        },
+        {
+          "modelInference": 894.8070068359375,
+          "avgPower": 506.7705383300781,
+          "energyUsed": 453.10498046875,
+          "preprocessingTime": 16.9950008392334,
+          "cameraSnapshotFps": 15.389113426208496
+        },
+        {
+          "modelInference": 907.8930053710938,
+          "avgPower": 517.7393798828125,
+          "energyUsed": 470.4911804199219,
+          "preprocessingTime": 19.993000030517578,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 892.4149780273438,
+          "avgPower": 513.1871948242188,
+          "energyUsed": 458.03863525390625,
+          "preprocessingTime": 16.743000030517578,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 901.3599853515625,
+          "avgPower": 507.7600402832031,
+          "energyUsed": 458.0429992675781,
+          "preprocessingTime": 17.30900001525879,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 910.7349853515625,
+          "avgPower": 530.2288818359375,
+          "energyUsed": 483.1312561035156,
+          "preprocessingTime": 16.85099983215332,
+          "cameraSnapshotFps": 15.39124584197998
+        },
+        {
+          "modelInference": 892.885009765625,
+          "avgPower": 512.9640502929688,
+          "energyUsed": 458.1553649902344,
+          "preprocessingTime": 16.83799934387207,
+          "cameraSnapshotFps": 15.39314079284668
+        },
+        {
+          "modelInference": 898.364990234375,
+          "avgPower": 527.0897216796875,
+          "energyUsed": 473.6497802734375,
+          "preprocessingTime": 16.74799919128418,
+          "cameraSnapshotFps": 15.386982917785645
+        },
+        {
+          "modelInference": 900.8280029296875,
+          "avgPower": 517.7421264648438,
+          "energyUsed": 466.386474609375,
+          "preprocessingTime": 16.7450008392334,
+          "cameraSnapshotFps": 15.394325256347656
+        },
+        {
+          "modelInference": 898.2039794921875,
+          "avgPower": 517.9117431640625,
+          "energyUsed": 465.1883850097656,
+          "preprocessingTime": 20.8700008392334,
+          "cameraSnapshotFps": 15.39124584197998
+        },
+        {
+          "modelInference": 955.2039794921875,
+          "avgPower": 516.4783325195312,
+          "energyUsed": 496.0892639160156,
+          "preprocessingTime": 16.8439998626709,
+          "cameraSnapshotFps": 15.387929916381836
+        },
+        {
+          "modelInference": 901.89501953125,
+          "avgPower": 521.0592041015625,
+          "energyUsed": 470.20379638671875,
+          "preprocessingTime": 17.118000030517578,
+          "cameraSnapshotFps": 15.389823913574219
+        },
+        {
+          "modelInference": 889.3770141601562,
+          "avgPower": 505.1513977050781,
+          "energyUsed": 449.2110290527344,
+          "preprocessingTime": 16.8439998626709,
+          "cameraSnapshotFps": 15.382248878479004
+        },
+        {
+          "modelInference": 889.3380126953125,
+          "avgPower": 509.15216064453125,
+          "energyUsed": 452.8392639160156,
+          "preprocessingTime": 16.926000595092773,
+          "cameraSnapshotFps": 15.388640403747559
+        },
+        {
+          "modelInference": 890.6649780273438,
+          "avgPower": 520.0691528320312,
+          "energyUsed": 463.3394775390625,
+          "preprocessingTime": 16.68400001525879,
+          "cameraSnapshotFps": 15.392904281616211
+        },
+        {
+          "modelInference": 902.5570068359375,
+          "avgPower": 508.6937561035156,
+          "energyUsed": 459.3634033203125,
+          "preprocessingTime": 16.75200080871582,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 908.3829956054688,
+          "avgPower": 509.837890625,
+          "energyUsed": 463.87457275390625,
+          "preprocessingTime": 18.298999786376953,
+          "cameraSnapshotFps": 15.386982917785645
+        },
+        {
+          "modelInference": 979.8289794921875,
+          "avgPower": 825.1484985351562,
+          "energyUsed": 807.7777709960938,
+          "preprocessingTime": 16.753000259399414,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 892.8779907226562,
+          "avgPower": 509.9371643066406,
+          "energyUsed": 455.3887634277344,
+          "preprocessingTime": 28.635000228881836,
+          "cameraSnapshotFps": 15.389113426208496
+        },
+        {
+          "modelInference": 920.9340209960938,
+          "avgPower": 510.1417541503906,
+          "energyUsed": 470.6413269042969,
+          "preprocessingTime": 16.742000579833984,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 927.8870239257812,
+          "avgPower": 516.72412109375,
+          "energyUsed": 480.900634765625,
+          "preprocessingTime": 20.62700080871582,
+          "cameraSnapshotFps": 15.392666816711426
+        },
+        {
+          "modelInference": 890.6229858398438,
+          "avgPower": 506.1903991699219,
+          "energyUsed": 450.83270263671875,
+          "preprocessingTime": 17.26799964904785,
+          "cameraSnapshotFps": 15.39479923248291
+        },
+        {
+          "modelInference": 894.1599731445312,
+          "avgPower": 504.23590087890625,
+          "energyUsed": 450.92828369140625,
+          "preprocessingTime": 16.841999053955078,
+          "cameraSnapshotFps": 15.388876914978027
+        },
+        {
+          "modelInference": 891.8939819335938,
+          "avgPower": 519.1025390625,
+          "energyUsed": 462.55047607421875,
+          "preprocessingTime": 16.75,
+          "cameraSnapshotFps": 15.393851280212402
+        },
+        {
+          "modelInference": 891.8270263671875,
+          "avgPower": 512.4686279296875,
+          "energyUsed": 457.0166015625,
+          "preprocessingTime": 16.739999771118164,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 895.4210205078125,
+          "avgPower": 506.3127136230469,
+          "energyUsed": 453.6497802734375,
+          "preprocessingTime": 16.583999633789062,
+          "cameraSnapshotFps": 15.399540901184082
+        },
+        {
+          "modelInference": 901.7650146484375,
+          "avgPower": 518.851806640625,
+          "energyUsed": 467.7798767089844,
+          "preprocessingTime": 16.964000701904297,
+          "cameraSnapshotFps": 15.393614768981934
+        },
+        {
+          "modelInference": 903.9940185546875,
+          "avgPower": 510.2191467285156,
+          "energyUsed": 461.9909973144531,
+          "preprocessingTime": 16.844999313354492,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 902.739990234375,
+          "avgPower": 506.98394775390625,
+          "energyUsed": 457.7646789550781,
+          "preprocessingTime": 16.740999221801758,
+          "cameraSnapshotFps": 15.388166427612305
+        },
+        {
+          "modelInference": 902.906005859375,
+          "avgPower": 503.9604797363281,
+          "energyUsed": 455.3533020019531,
+          "preprocessingTime": 16.847000122070312,
+          "cameraSnapshotFps": 15.389823913574219
+        },
+        {
+          "modelInference": 888.9940185546875,
+          "avgPower": 504.2803649902344,
+          "energyUsed": 448.2463073730469,
+          "preprocessingTime": 16.836000442504883,
+          "cameraSnapshotFps": 15.386982917785645
+        },
+        {
+          "modelInference": 901.7979736328125,
+          "avgPower": 506.28564453125,
+          "energyUsed": 456.39691162109375,
+          "preprocessingTime": 17.31800079345703,
+          "cameraSnapshotFps": 15.394562721252441
+        },
+        {
+          "modelInference": 897.094970703125,
+          "avgPower": 504.2461242675781,
+          "energyUsed": 452.416259765625,
+          "preprocessingTime": 16.70199966430664,
+          "cameraSnapshotFps": 15.388640403747559
+        },
+        {
+          "modelInference": 893.1010131835938,
+          "avgPower": 508.4827880859375,
+          "energyUsed": 454.03338623046875,
+          "preprocessingTime": 16.766000747680664,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 889.1320190429688,
+          "avgPower": 507.2806701660156,
+          "energyUsed": 451.01434326171875,
+          "preprocessingTime": 16.8439998626709,
+          "cameraSnapshotFps": 15.393377304077148
+        },
+        {
+          "modelInference": 902.6900024414062,
+          "avgPower": 504.3318176269531,
+          "energyUsed": 455.1684265136719,
+          "preprocessingTime": 16.7549991607666,
+          "cameraSnapshotFps": 15.393614768981934
+        },
+        {
+          "modelInference": 911.8319702148438,
+          "avgPower": 507.39666748046875,
+          "energyUsed": 463.01727294921875,
+          "preprocessingTime": 16.8799991607666,
+          "cameraSnapshotFps": 15.394088745117188
+        },
+        {
+          "modelInference": 907.4710083007812,
+          "avgPower": 508.95001220703125,
+          "energyUsed": 462.25732421875,
+          "preprocessingTime": 16.75200080871582,
+          "cameraSnapshotFps": 15.392666816711426
+        },
+        {
+          "modelInference": 888.1270141601562,
+          "avgPower": 504.2134704589844,
+          "energyUsed": 447.7857360839844,
+          "preprocessingTime": 16.94300079345703,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 904.5390014648438,
+          "avgPower": 511.9281005859375,
+          "energyUsed": 463.6724853515625,
+          "preprocessingTime": 16.8439998626709,
+          "cameraSnapshotFps": 15.363343238830566
+        },
+        {
+          "modelInference": 895.155029296875,
+          "avgPower": 506.7461242675781,
+          "energyUsed": 453.5151062011719,
+          "preprocessingTime": 16.753999710083008,
+          "cameraSnapshotFps": 15.39124584197998
+        },
+        {
+          "modelInference": 891.3519897460938,
+          "avgPower": 505.3230285644531,
+          "energyUsed": 450.4736022949219,
+          "preprocessingTime": 16.750999450683594,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 890.8889770507812,
+          "avgPower": 505.8090515136719,
+          "energyUsed": 450.66290283203125,
+          "preprocessingTime": 16.750999450683594,
+          "cameraSnapshotFps": 15.393614768981934
+        },
+        {
+          "modelInference": 889.8709716796875,
+          "avgPower": 504.9563293457031,
+          "energyUsed": 449.43927001953125,
+          "preprocessingTime": 16.8439998626709,
+          "cameraSnapshotFps": 15.387929916381836
+        },
+        {
+          "modelInference": 903.8179931640625,
+          "avgPower": 515.3062133789062,
+          "energyUsed": 466.0439453125,
+          "preprocessingTime": 16.84600067138672,
+          "cameraSnapshotFps": 15.393851280212402
+        },
+        {
+          "modelInference": 900.5349731445312,
+          "avgPower": 504.517822265625,
+          "energyUsed": 454.8277893066406,
+          "preprocessingTime": 17.18400001525879,
+          "cameraSnapshotFps": 15.393614768981934
+        },
+        {
+          "modelInference": 915.8040161132812,
+          "avgPower": 524.4981689453125,
+          "energyUsed": 480.5636291503906,
+          "preprocessingTime": 16.850000381469727,
+          "cameraSnapshotFps": 15.39124584197998
+        },
+        {
+          "modelInference": 894.8040161132812,
+          "avgPower": 508.3707275390625,
+          "energyUsed": 455.4412536621094,
+          "preprocessingTime": 16.832000732421875,
+          "cameraSnapshotFps": 15.393614768981934
+        },
+        {
+          "modelInference": 891.39697265625,
+          "avgPower": 514.6981201171875,
+          "energyUsed": 458.762451171875,
+          "preprocessingTime": 16.72599983215332,
+          "cameraSnapshotFps": 15.394325256347656
+        },
+        {
+          "modelInference": 888.2449951171875,
+          "avgPower": 503.9862365722656,
+          "energyUsed": 447.70068359375,
+          "preprocessingTime": 16.871999740600586,
+          "cameraSnapshotFps": 15.393614768981934
+        },
+        {
+          "modelInference": 893.3040161132812,
+          "avgPower": 521.0370483398438,
+          "energyUsed": 465.1286926269531,
+          "preprocessingTime": 16.75,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 889.8319702148438,
+          "avgPower": 502.2061767578125,
+          "energyUsed": 446.918701171875,
+          "preprocessingTime": 16.738000869750977,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 889.75,
+          "avgPower": 503.1269836425781,
+          "energyUsed": 447.72735595703125,
+          "preprocessingTime": 16.850000381469727,
+          "cameraSnapshotFps": 15.394088745117188
+        },
+        {
+          "modelInference": 889.0780029296875,
+          "avgPower": 504.900634765625,
+          "energyUsed": 448.9429016113281,
+          "preprocessingTime": 17.033000946044922,
+          "cameraSnapshotFps": 15.398355484008789
+        },
+        {
+          "modelInference": 901.7899780273438,
+          "avgPower": 506.92242431640625,
+          "energyUsed": 457.325927734375,
+          "preprocessingTime": 16.8439998626709,
+          "cameraSnapshotFps": 15.399304389953613
+        },
+        {
+          "modelInference": 910.97998046875,
+          "avgPower": 524.763427734375,
+          "energyUsed": 479.15374755859375,
+          "preprocessingTime": 16.74799919128418,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 892.322998046875,
+          "avgPower": 518.9358520507812,
+          "energyUsed": 463.1069030761719,
+          "preprocessingTime": 16.597000122070312,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 891.5089721679688,
+          "avgPower": 519.5505981445312,
+          "energyUsed": 463.2562561035156,
+          "preprocessingTime": 16.84600067138672,
+          "cameraSnapshotFps": 15.392192840576172
+        },
+        {
+          "modelInference": 895.9340209960938,
+          "avgPower": 504.61474609375,
+          "energyUsed": 452.56085205078125,
+          "preprocessingTime": 16.836000442504883,
+          "cameraSnapshotFps": 15.399066925048828
+        },
+        {
+          "modelInference": 888.4580078125,
+          "avgPower": 503.7595520019531,
+          "energyUsed": 447.452392578125,
+          "preprocessingTime": 16.75,
+          "cameraSnapshotFps": 15.388876914978027
+        },
+        {
+          "modelInference": 910.93798828125,
+          "avgPower": 504.38128662109375,
+          "energyUsed": 460.38726806640625,
+          "preprocessingTime": 16.836999893188477,
+          "cameraSnapshotFps": 15.392430305480957
+        },
+        {
+          "modelInference": 889.927978515625,
+          "avgPower": 508.7265930175781,
+          "energyUsed": 452.68792724609375,
+          "preprocessingTime": 16.84600067138672,
+          "cameraSnapshotFps": 15.393851280212402
+        },
+        {
+          "modelInference": 889.8619995117188,
+          "avgPower": 505.9310302734375,
+          "energyUsed": 450.1750183105469,
+          "preprocessingTime": 16.740999221801758,
+          "cameraSnapshotFps": 15.395036697387695
+        },
+        {
+          "modelInference": 919.2340087890625,
+          "avgPower": 518.4752807617188,
+          "energyUsed": 476.62518310546875,
+          "preprocessingTime": 16.746000289916992,
+          "cameraSnapshotFps": 15.393851280212402
+        },
+        {
+          "modelInference": 889.5490112304688,
+          "avgPower": 504.50299072265625,
+          "energyUsed": 448.6598815917969,
+          "preprocessingTime": 16.841999053955078,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 899.9459838867188,
+          "avgPower": 504.0384521484375,
+          "energyUsed": 453.4791259765625,
+          "preprocessingTime": 16.687000274658203,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 893.56298828125,
+          "avgPower": 523.4229125976562,
+          "energyUsed": 467.6485900878906,
+          "preprocessingTime": 20.695999145507812,
+          "cameraSnapshotFps": 15.393377304077148
+        },
+        {
+          "modelInference": 888.9630126953125,
+          "avgPower": 504.9918212890625,
+          "energyUsed": 449.0163879394531,
+          "preprocessingTime": 17.298999786376953,
+          "cameraSnapshotFps": 15.383432388305664
+        },
+        {
+          "modelInference": 902.7239990234375,
+          "avgPower": 516.7275390625,
+          "energyUsed": 466.5908508300781,
+          "preprocessingTime": 16.76300048828125,
+          "cameraSnapshotFps": 15.39148235321045
+        },
+        {
+          "modelInference": 889.2379760742188,
+          "avgPower": 508.017578125,
+          "energyUsed": 451.8422546386719,
+          "preprocessingTime": 16.850000381469727,
+          "cameraSnapshotFps": 15.389823913574219
+        },
+        {
+          "modelInference": 898.8889770507812,
+          "avgPower": 508.1773986816406,
+          "energyUsed": 457.3843688964844,
+          "preprocessingTime": 16.844999313354492,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 889.822998046875,
+          "avgPower": 504.6505432128906,
+          "energyUsed": 448.99505615234375,
+          "preprocessingTime": 16.743999481201172,
+          "cameraSnapshotFps": 15.39314079284668
+        },
+        {
+          "modelInference": 889.4810180664062,
+          "avgPower": 505.0471496582031,
+          "energyUsed": 449.23590087890625,
+          "preprocessingTime": 16.749000549316406,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 911.573974609375,
+          "avgPower": 503.9753723144531,
+          "energyUsed": 460.4745178222656,
+          "preprocessingTime": 16.75,
+          "cameraSnapshotFps": 15.39479923248291
+        },
+        {
+          "modelInference": 902.416015625,
+          "avgPower": 505.68939208984375,
+          "energyUsed": 456.2397766113281,
+          "preprocessingTime": 16.839000701904297,
+          "cameraSnapshotFps": 15.389113426208496
+        },
+        {
+          "modelInference": 902.8619995117188,
+          "avgPower": 503.2427978515625,
+          "energyUsed": 454.4221496582031,
+          "preprocessingTime": 16.760000228881836,
+          "cameraSnapshotFps": 15.389823913574219
+        },
+        {
+          "modelInference": 918.8099975585938,
+          "avgPower": 512.313720703125,
+          "energyUsed": 472.44476318359375,
+          "preprocessingTime": 16.764999389648438,
+          "cameraSnapshotFps": 15.387929916381836
+        },
+        {
+          "modelInference": 904.0130004882812,
+          "avgPower": 526.4069213867188,
+          "energyUsed": 475.78118896484375,
+          "preprocessingTime": 16.854999542236328,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 895.7620239257812,
+          "avgPower": 526.1414184570312,
+          "energyUsed": 471.6115417480469,
+          "preprocessingTime": 16.715999603271484,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 899.2080078125,
+          "avgPower": 529.864501953125,
+          "energyUsed": 476.3793029785156,
+          "preprocessingTime": 18.413999557495117,
+          "cameraSnapshotFps": 15.399778366088867
+        },
+        {
+          "modelInference": 890.1820068359375,
+          "avgPower": 504.5460205078125,
+          "energyUsed": 448.94854736328125,
+          "preprocessingTime": 16.777000427246094,
+          "cameraSnapshotFps": 15.395273208618164
+        },
+        {
+          "modelInference": 889.0659790039062,
+          "avgPower": 505.12725830078125,
+          "energyUsed": 449.07867431640625,
+          "preprocessingTime": 16.868999481201172,
+          "cameraSnapshotFps": 15.391718864440918
+        },
+        {
+          "modelInference": 904.260009765625,
+          "avgPower": 518.1832275390625,
+          "energyUsed": 468.4590148925781,
+          "preprocessingTime": 16.886999130249023,
+          "cameraSnapshotFps": 15.39551067352295
+        },
+        {
+          "modelInference": 900.8209838867188,
+          "avgPower": 507.5050354003906,
+          "energyUsed": 457.1282958984375,
+          "preprocessingTime": 16.78499984741211,
+          "cameraSnapshotFps": 15.385088920593262
+        },
+        {
+          "modelInference": 890.1799926757812,
+          "avgPower": 502.16656494140625,
+          "energyUsed": 447.082275390625,
+          "preprocessingTime": 16.895000457763672,
+          "cameraSnapshotFps": 15.400727272033691
+        },
+        {
+          "modelInference": 889.8150024414062,
+          "avgPower": 506.3529052734375,
+          "energyUsed": 450.5231628417969,
+          "preprocessingTime": 16.87700080871582,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 909.4199829101562,
+          "avgPower": 504.9576721191406,
+          "energyUsed": 459.9316101074219,
+          "preprocessingTime": 17.26799964904785,
+          "cameraSnapshotFps": 15.38958740234375
+        },
+        {
+          "modelInference": 891.25,
+          "avgPower": 506.0393981933594,
+          "energyUsed": 450.9307861328125,
+          "preprocessingTime": 16.87299919128418,
+          "cameraSnapshotFps": 15.388876914978027
+        },
+        {
+          "modelInference": 896.81201171875,
+          "avgPower": 505.9976806640625,
+          "energyUsed": 453.60174560546875,
+          "preprocessingTime": 16.77400016784668,
+          "cameraSnapshotFps": 15.393614768981934
+        },
+        {
+          "modelInference": 889.4849853515625,
+          "avgPower": 505.8890075683594,
+          "energyUsed": 449.970703125,
+          "preprocessingTime": 16.895999908447266,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 890.1530151367188,
+          "avgPower": 507.4884033203125,
+          "energyUsed": 451.4295349121094,
+          "preprocessingTime": 17.350000381469727,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 904.3300170898438,
+          "avgPower": 515.59228515625,
+          "energyUsed": 466.9007873535156,
+          "preprocessingTime": 16.850000381469727,
+          "cameraSnapshotFps": 15.388876914978027
+        },
+        {
+          "modelInference": 906.8040161132812,
+          "avgPower": 517.9452514648438,
+          "energyUsed": 470.2179260253906,
+          "preprocessingTime": 16.849000930786133,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 890.7680053710938,
+          "avgPower": 510.1289978027344,
+          "energyUsed": 454.3382263183594,
+          "preprocessingTime": 16.83099937438965,
+          "cameraSnapshotFps": 15.388402938842773
+        },
+        {
+          "modelInference": 889.3270263671875,
+          "avgPower": 506.5877990722656,
+          "energyUsed": 450.5855407714844,
+          "preprocessingTime": 16.735000610351562,
+          "cameraSnapshotFps": 15.390534400939941
+        },
+        {
+          "modelInference": 902.677001953125,
+          "avgPower": 503.48101806640625,
+          "energyUsed": 454.33935546875,
+          "preprocessingTime": 16.849000930786133,
+          "cameraSnapshotFps": 15.390297889709473
+        },
+        {
+          "modelInference": 902.385986328125,
+          "avgPower": 514.0127563476562,
+          "energyUsed": 464.242431640625,
+          "preprocessingTime": 18.457000732421875,
+          "cameraSnapshotFps": 15.390771865844727
+        },
+        {
+          "modelInference": 889.051025390625,
+          "avgPower": 502.5412902832031,
+          "energyUsed": 446.62005615234375,
+          "preprocessingTime": 16.75200080871582,
+          "cameraSnapshotFps": 15.393851280212402
+        },
+        {
+          "modelInference": 895.1160278320312,
+          "avgPower": 503.7133483886719,
+          "energyUsed": 450.8189697265625,
+          "preprocessingTime": 16.84000015258789,
+          "cameraSnapshotFps": 15.394325256347656
+        },
+        {
+          "modelInference": 890.7020263671875,
+          "avgPower": 514.864990234375,
+          "energyUsed": 458.71441650390625,
+          "preprocessingTime": 16.856000900268555,
+          "cameraSnapshotFps": 15.386982917785645
+        },
+        {
+          "modelInference": 902.8319702148438,
+          "avgPower": 508.8020935058594,
+          "energyUsed": 459.613525390625,
+          "preprocessingTime": 16.746000289916992,
+          "cameraSnapshotFps": 15.387455940246582
+        },
+        {
+          "modelInference": 891.2890014648438,
+          "avgPower": 514.7058715820312,
+          "energyUsed": 458.8966369628906,
+          "preprocessingTime": 16.756000518798828,
+          "cameraSnapshotFps": 15.393377304077148
+        },
+        {
+          "modelInference": 902.6599731445312,
+          "avgPower": 522.0498657226562,
+          "energyUsed": 471.6595764160156,
+          "preprocessingTime": 17.316999435424805,
+          "cameraSnapshotFps": 15.399540901184082
+        },
+        {
+          "modelInference": 890.0809936523438,
+          "avgPower": 503.9563293457031,
+          "energyUsed": 449.1929016113281,
+          "preprocessingTime": 18.499000549316406,
+          "cameraSnapshotFps": 15.387929916381836
+        },
+        {
+          "modelInference": 916.7750244140625,
+          "avgPower": 522.7628173828125,
+          "energyUsed": 479.76214599609375,
+          "preprocessingTime": 22.198999404907227,
+          "cameraSnapshotFps": 15.392666816711426
+        },
+        {
+          "modelInference": 890.1339721679688,
+          "avgPower": 507.98028564453125,
+          "energyUsed": 452.22686767578125,
+          "preprocessingTime": 16.767000198364258,
+          "cameraSnapshotFps": 15.392430305480957
+        },
+        {
+          "modelInference": 903.81201171875,
+          "avgPower": 506.3973388671875,
+          "energyUsed": 457.5927429199219,
+          "preprocessingTime": 16.77400016784668,
+          "cameraSnapshotFps": 15.39124584197998
+        },
+        {
+          "modelInference": 903.7979736328125,
+          "avgPower": 506.5523376464844,
+          "energyUsed": 458.0278015136719,
+          "preprocessingTime": 16.770999908447266,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 891.2650146484375,
+          "avgPower": 510.9870300292969,
+          "energyUsed": 455.4507751464844,
+          "preprocessingTime": 16.861000061035156,
+          "cameraSnapshotFps": 15.389350891113281
+        },
+        {
+          "modelInference": 890.2550048828125,
+          "avgPower": 506.74969482421875,
+          "energyUsed": 451.20574951171875,
+          "preprocessingTime": 16.76799964904785,
+          "cameraSnapshotFps": 15.392192840576172
+        },
+        {
+          "modelInference": 900.4400024414062,
+          "avgPower": 509.1484375,
+          "energyUsed": 458.89019775390625,
+          "preprocessingTime": 16.808000564575195,
+          "cameraSnapshotFps": 15.396932601928711
+        },
+        {
+          "modelInference": 905.9660034179688,
+          "avgPower": 517.1650390625,
+          "energyUsed": 468.5771179199219,
+          "preprocessingTime": 16.871999740600586,
+          "cameraSnapshotFps": 15.387455940246582
+        },
+        {
+          "modelInference": 891.8889770507812,
+          "avgPower": 518.4281616210938,
+          "energyUsed": 462.4935302734375,
+          "preprocessingTime": 17.214000701904297,
+          "cameraSnapshotFps": 15.392192840576172
+        },
+        {
+          "modelInference": 892.8489990234375,
+          "avgPower": 514.8486328125,
+          "energyUsed": 459.6729431152344,
+          "preprocessingTime": 16.77899932861328,
+          "cameraSnapshotFps": 15.391956329345703
+        },
+        {
+          "modelInference": 891.3829956054688,
+          "avgPower": 519.040283203125,
+          "energyUsed": 462.73248291015625,
+          "preprocessingTime": 16.777000427246094,
+          "cameraSnapshotFps": 15.38958740234375
+        },
+        {
+          "modelInference": 889.6209716796875,
+          "avgPower": 504.0957336425781,
+          "energyUsed": 448.55096435546875,
+          "preprocessingTime": 17.016000747680664,
+          "cameraSnapshotFps": 15.390061378479004
+        },
+        {
+          "modelInference": 914.2319946289062,
+          "avgPower": 513.6348266601562,
+          "energyUsed": 470.2068786621094,
+          "preprocessingTime": 18.010000228881836,
+          "cameraSnapshotFps": 15.39148235321045
+        }
+      ],
+      "startingIdlePower": 415.1398417154948,
+      "startingIdlePowerStd": 4.849991114247108,
+      "startingAvgEnergy": 348.40228678385415,
+      "startingAvgEnergyStd": 4.331424904755739,
+      "startingIdleSamples": 15,
+      "startingIdleData": [
+        {
+          "avgPower": 411.6990661621094,
+          "energyUsed": 345.2443542480469
+        },
+        {
+          "avgPower": 416.90087890625,
+          "energyUsed": 349.8636474609375
+        },
+        {
+          "avgPower": 409.917236328125,
+          "energyUsed": 343.95294189453125
+        },
+        {
+          "avgPower": 416.6618347167969,
+          "energyUsed": 349.442626953125
+        },
+        {
+          "avgPower": 411.6174011230469,
+          "energyUsed": 345.00616455078125
+        },
+        {
+          "avgPower": 409.90399169921875,
+          "energyUsed": 343.7282409667969
+        },
+        {
+          "avgPower": 421.3712158203125,
+          "energyUsed": 353.568603515625
+        },
+        {
+          "avgPower": 416.4255676269531,
+          "energyUsed": 349.0857849121094
+        },
+        {
+          "avgPower": 420.5174255371094,
+          "energyUsed": 353.015625
+        },
+        {
+          "avgPower": 415.4137268066406,
+          "energyUsed": 348.6726989746094
+        },
+        {
+          "avgPower": 417.05853271484375,
+          "energyUsed": 350.7762756347656
+        },
+        {
+          "avgPower": 417.1696472167969,
+          "energyUsed": 350.4813537597656
+        },
+        {
+          "avgPower": 407.434814453125,
+          "energyUsed": 341.697509765625
+        },
+        {
+          "avgPower": 424.4725036621094,
+          "energyUsed": 357.1463928222656
+        },
+        {
+          "avgPower": 410.5337829589844,
+          "energyUsed": 344.3520812988281
+        }
+      ],
+      "endingIdlePower": 416.4282653808594,
+      "endingIdlePowerStd": 8.88635814335444,
+      "endingAvgEnergy": 349.2579284667969,
+      "endingAvgEnergyStd": 7.433329900260441,
+      "endingIdleSamples": 15,
+      "endingIdleData": [
+        {
+          "avgPower": 414.1134338378906,
+          "energyUsed": 347.3277587890625
+        },
+        {
+          "avgPower": 422.8001403808594,
+          "energyUsed": 354.1261901855469
+        },
+        {
+          "avgPower": 446.4162292480469,
+          "energyUsed": 374.39703369140625
+        },
+        {
+          "avgPower": 417.1381530761719,
+          "energyUsed": 349.7403869628906
+        },
+        {
+          "avgPower": 413.4092712402344,
+          "energyUsed": 346.76617431640625
+        },
+        {
+          "avgPower": 415.1316223144531,
+          "energyUsed": 347.8564758300781
+        },
+        {
+          "avgPower": 412.9515075683594,
+          "energyUsed": 346.42291259765625
+        },
+        {
+          "avgPower": 412.80560302734375,
+          "energyUsed": 346.2217712402344
+        },
+        {
+          "avgPower": 415.1595764160156,
+          "energyUsed": 348.1876525878906
+        },
+        {
+          "avgPower": 411.2863464355469,
+          "energyUsed": 344.9512939453125
+        },
+        {
+          "avgPower": 409.6279296875,
+          "energyUsed": 343.4939270019531
+        },
+        {
+          "avgPower": 415.61102294921875,
+          "energyUsed": 349.6663513183594
+        },
+        {
+          "avgPower": 409.701171875,
+          "energyUsed": 343.5819091796875
+        },
+        {
+          "avgPower": 415.4821472167969,
+          "energyUsed": 348.4837646484375
+        },
+        {
+          "avgPower": 414.7898254394531,
+          "energyUsed": 347.64532470703125
+        }
+      ],
+      "warmupInferences": 2,
+      "warmupData": [
+        {
+          "modelInference": 903.64697265625,
+          "avgPower": 507.2505798339844,
+          "energyUsed": 458.3892822265625,
+          "preprocessingTime": 16.941999435424805,
+          "cameraSnapshotFps": 15.391008377075195
+        },
+        {
+          "modelInference": 904.7839965820312,
+          "avgPower": 507.8654479980469,
+          "energyUsed": 459.45245361328125,
+          "preprocessingTime": 16.78700065612793,
+          "cameraSnapshotFps": 15.38958740234375
+        }
+      ],
+      "modelPeakMemoryKB": 505.8359375,
+      "summary": {
+        "n": 200,
+        "modelInferenceMs": {
+          "n": 200,
+          "mean": 900.803452758789,
+          "std": 13.0478524581239,
+          "min": 888.1270141601562,
+          "max": 979.8289794921875,
+          "p50": 898.1684875488281,
+          "p75": 904.2775115966797,
+          "p90": 915.9011169433594,
+          "p99": 952.6092175292969
+        },
+        "preprocessingMs": {
+          "n": 200,
+          "mean": 17.21774003982544,
+          "std": 1.4450153553627998,
+          "min": 16.583999633789062,
+          "max": 28.635000228881836,
+          "p50": 16.84000015258789,
+          "p75": 16.87399959564209,
+          "p90": 17.352700424194335,
+          "p99": 23.44410978317259
+        },
+        "endToEndMs": {
+          "n": 200,
+          "mean": 918.0211927986145,
+          "std": 13.110958348835368,
+          "min": 905.0700149536133,
+          "max": 996.5819797515869,
+          "p50": 915.6574945449829,
+          "p75": 921.4154987335205,
+          "p90": 932.7522159576416,
+          "p99": 969.3532275581359
+        },
+        "energyPerInference": {
+          "n": 200,
+          "mean": 462.3969253540039,
+          "std": 30.8388453780178,
+          "min": 445.7636413574219,
+          "max": 807.7777709960938,
+          "p50": 457.3551483154297,
+          "p75": 465.14361572265625,
+          "p90": 473.3454315185547,
+          "p99": 554.9028900146474
+        },
+        "avgPowerPerInference": {
+          "n": 200,
+          "mean": 512.8354522705079,
+          "std": 27.372263065978476,
+          "min": 501.009033203125,
+          "max": 825.1484985351562,
+          "p50": 507.7266845703125,
+          "p75": 514.7415618896484,
+          "p90": 520.0819519042968,
+          "p99": 583.490069580077
+        },
+        "cameraSnapshotFps": {
+          "n": 200,
+          "mean": 15.390605511665344,
+          "std": 0.005609567448466339,
+          "min": 15.348252296447754,
+          "max": 15.400727272033691,
+          "p50": 15.391008377075195,
+          "p75": 15.392904281616211,
+          "p90": 15.394586372375489,
+          "p99": 15.39954327583313
+        },
+        "idleBaselinePower": 415.78405354817664,
+        "idleSamplePower": {
+          "n": 30,
+          "mean": 415.7840535481771,
+          "std": 7.064498700042991,
+          "min": 407.434814453125,
+          "max": 446.4162292480469,
+          "p50": 415.1455993652344,
+          "p75": 417.0191192626953,
+          "p90": 421.5141082763672,
+          "p99": 440.052548828125
+        },
+        "idleSampleEnergy": {
+          "n": 30,
+          "mean": 348.8301076253255,
+          "std": 5.993415386143351,
+          "min": 341.697509765625,
+          "max": 374.39703369140625,
+          "p50": 348.0220642089844,
+          "p75": 349.8328323364258,
+          "p90": 353.6243621826172,
+          "p99": 369.3943478393555
+        },
+        "netEnergyPerInference": {
+          "n": 200,
+          "mean": 87.85721431576069,
+          "std": 27.14612384750555,
+          "min": 75.85053717587692,
+          "max": 400.38050611885836,
+          "p50": 82.91934117705634,
+          "p75": 89.27757202529466,
+          "p90": 95.1110289798187,
+          "p99": 158.83965811273418
+        },
+        "netPowerPerInference": {
+          "n": 200,
+          "mean": 97.05139872233052,
+          "std": 27.372263065978448,
+          "min": 85.2249796549479,
+          "max": 409.36444498697915,
+          "p50": 91.9426310221354,
+          "p75": 98.95750834147134,
+          "p90": 104.29789835611977,
+          "p99": 167.70601603189994
+        },
+        "modelPeakMemoryKB": 505.8359375
+      }
+    }
+  ],
+  "updatedAt": "2026-12-04T22:00:20.741Z",
+  "summary": {
+    "sessions": 2,
+    "n": 400,
+    "modelInferenceMs": {
+      "n": 400,
+      "mean": 902.885645904541,
+      "std": 15.09674233612969,
+      "min": 887.927978515625,
+      "max": 980.85498046875,
+      "p50": 899.2519836425781,
+      "p75": 907.9292602539062,
+      "p90": 921.1495056152344,
+      "p99": 952.6092175292969
+    },
+    "preprocessingMs": {
+      "n": 400,
+      "mean": 17.2869425201416,
+      "std": 1.662115437035509,
+      "min": 16.583999633789062,
+      "max": 37.21099853515625,
+      "p50": 16.849000930786133,
+      "p75": 16.93000030517578,
+      "p90": 17.646900367736816,
+      "p99": 23.443069782257062
+    },
+    "endToEndMs": {
+      "n": 400,
+      "mean": 920.1725884246827,
+      "std": 15.254200831460258,
+      "min": 904.7140254974365,
+      "max": 1000.842981338501,
+      "p50": 917.2554969787598,
+      "p75": 925.5737609863281,
+      "p90": 939.1362091064453,
+      "p99": 971.997481212616
+    },
+    "energyPerInference": {
+      "n": 400,
+      "mean": 463.67043411254883,
+      "std": 23.986200640466013,
+      "min": 445.7636413574219,
+      "max": 807.7777709960938,
+      "p50": 459.04783630371094,
+      "p75": 468.2786865234375,
+      "p90": 478.1926330566406,
+      "p99": 513.8650286865233
+    },
+    "avgPowerPerInference": {
+      "n": 400,
+      "mean": 513.0234814453125,
+      "std": 20.277159406276006,
+      "min": 501.009033203125,
+      "max": 825.1484985351562,
+      "p50": 509.4207305908203,
+      "p75": 515.6526184082031,
+      "p90": 521.2712768554687,
+      "p99": 538.2148272705074
+    },
+    "cameraSnapshotFps": {
+      "n": 400,
+      "mean": 15.390693643093108,
+      "std": 0.010136370317695532,
+      "min": 15.279305458068848,
+      "max": 15.49594783782959,
+      "p50": 15.391008377075195,
+      "p75": 15.39314079284668,
+      "p90": 15.395036697387695,
+      "p99": 15.40025471687317
+    },
+    "idleBaselinePower": 421.11912892659683,
+    "idleSamplePower": {
+      "n": 60,
+      "mean": 421.11912892659507,
+      "std": 14.948575287724688,
+      "min": 407.434814453125,
+      "max": 514.6605224609375,
+      "p50": 417.0983428955078,
+      "p75": 422.92967224121094,
+      "p90": 433.58697814941405,
+      "p99": 474.3963894653318
+    },
+    "idleSampleEnergy": {
+      "n": 60,
+      "mean": 353.48691914876304,
+      "std": 12.646344795149478,
+      "min": 341.697509765625,
+      "max": 431.9859924316406,
+      "p50": 350.2642364501953,
+      "p75": 354.9854278564453,
+      "p90": 364.81145629882815,
+      "p99": 398.0085067749022
+    },
+    "netEnergyPerInference": {
+      "n": 400,
+      "mean": 83.43690873151742,
+      "std": 20.633346192773022,
+      "min": 67.47140748651901,
+      "max": 400.38050611885836,
+      "p50": 80.87751151925696,
+      "p75": 86.23088247088104,
+      "p90": 93.00489007496796,
+      "p99": 106.8653219355524
+    },
+    "netPowerPerInference": {
+      "n": 400,
+      "mean": 91.9043525187176,
+      "std": 20.92095195807762,
+      "min": 75.87038065592446,
+      "max": 409.36444498697915,
+      "p50": 89.41265513102212,
+      "p75": 94.07865549723306,
+      "p90": 102.30618845621744,
+      "p99": 119.53696955362918
+    },
+    "modelPeakMemoryKB": 505.8359375,
+    "betweenSessions": {
+      "modelInferenceMsP50": {
+        "n": 2,
+        "mean": 899.3912353515625,
+        "std": 1.729226525988855,
+        "min": 898.1684875488281,
+        "max": 900.6139831542969,
+        "p50": 899.3912353515625,
+        "p75": 900.0026092529297,
+        "p90": 900.36943359375,
+        "p99": 900.5895281982422
+      },
+      "modelInferenceMsP99": {
+        "n": 2,
+        "mean": 952.5455166625976,
+        "std": 0.09008662962102013,
+        "min": 952.4818157958983,
+        "max": 952.6092175292969,
+        "p50": 952.5455166625976,
+        "p75": 952.5773670959472,
+        "p90": 952.5964773559571,
+        "p99": 952.6079435119628
+      },
+      "endToEndMsP50": {
+        "n": 2,
+        "mean": 916.7299914360046,
+        "std": 1.5167396488859077,
+        "min": 915.6574945449829,
+        "max": 917.8024883270264,
+        "p50": 916.7299914360046,
+        "p75": 917.2662398815155,
+        "p90": 917.587988948822,
+        "p99": 917.781038389206
+      },
+      "energyPerInferenceMean": {
+        "n": 2,
+        "mean": 463.67043411254883,
+        "std": 1.8010133581351502,
+        "min": 462.3969253540039,
+        "max": 464.9439428710937,
+        "p50": 463.67043411254883,
+        "p75": 464.30718849182125,
+        "p90": 464.68924111938475,
+        "p99": 464.91847269592284
+      },
+      "netEnergyPerInferenceMean": {
+        "n": 2,
+        "mean": 83.43690873151735,
+        "std": 6.251256107070465,
+        "min": 79.016603147274,
+        "max": 87.85721431576069,
+        "p50": 83.43690873151735,
+        "p75": 85.64706152363901,
+        "p90": 86.97315319891202,
+        "p99": 87.76880820407582
+      }
+    }
+  }
+}
