@@ -7,6 +7,10 @@ import EspSerialLog from "./EspSerialLog";
 import WebsiteSerialLog from "./WebsiteSerialLog";
 import LastImage from "./LastImage";
 import ExperimentControls from "./ExperimentControls";
+import { RESOLUTIONS } from "@/lib/dataset";
+import { saveDebugCapture } from "@/lib/debugCapture";
+
+const MODEL_RES_KEY = "modelResolution";
 
 // How many ESP serial log entries to keep before dropping the oldest.
 const MAX_ESP_LOGS = 500;
@@ -44,8 +48,27 @@ export default function Dashboard() {
   const [espLogs, setEspLogs] = useState([]);
   const [websiteLogs, setWebsiteLogs] = useState([]);
   const [status, setStatus] = useState("disconnected");
+  const [espUrl, setEspUrl] = useState(DEFAULT_ESP_URL);
   const [lastImage, setLastImage] = useState(null);
+  // Input resolution of the model flashed on the ESP. Used to place live
+  // keypoints and as the eval set for accuracy runs. Remembered across reloads.
+  const [modelRes, setModelRes] = useState(224);
+  useEffect(() => {
+    const saved = Number(localStorage.getItem(MODEL_RES_KEY));
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore after hydration
+    if (RESOLUTIONS.includes(saved)) setModelRes(saved);
+  }, []);
+  useEffect(() => {
+    modelResRef.current = modelRes;
+  }, [modelRes]);
+  const changeModelRes = (e) => {
+    const res = Number(e.target.value);
+    setModelRes(res);
+    localStorage.setItem(MODEL_RES_KEY, String(res));
+  };
   const espRef = useRef(null);
+  // Read inside the socket callback, which is created once.
+  const modelResRef = useRef(224);
 
   // Experiment state lives outside React; the UI just subscribes to it.
   const [runner] = useState(() => new ExperimentRunner());
@@ -62,7 +85,12 @@ export default function Dashboard() {
   );
 
   useEffect(() => {
-    const esp = new EspSocket(DEFAULT_ESP_URL, {
+    // ?esp=ws://host:port/ws in the page URL overrides the ESP address
+    // (another IP, or a mock server for testing).
+    const url = new URLSearchParams(window.location.search).get("esp") || DEFAULT_ESP_URL;
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- shown in the header
+    setEspUrl(url);
+    const esp = new EspSocket(url, {
       onStatus: (s) => {
         setStatus(s);
         if (s === "disconnected") runner.handleDisconnect();
@@ -85,6 +113,16 @@ export default function Dashboard() {
             bytes: msg.bytes,
             keypoints: msg.keypoints,
           });
+          // Keep a copy on disk (debug/) so a bad prediction can be inspected.
+          saveDebugCapture({ ...msg, modelRes: modelResRef.current })
+            .then(({ files, checks: c }) =>
+              addWebsiteLog(
+                `[debug] saved ${files[1]} | ${c.count} kp, bbox x ${c.bbox?.xMin}-${c.bbox?.xMax} ` +
+                  `y ${c.bbox?.yMin}-${c.bbox?.yMax}, palm ${c.palmSize}px @ ${c.palmAngleDeg}°, ` +
+                  `${c.outOfImage} outside image`,
+              ),
+            )
+            .catch((err) => addWebsiteLog(`[debug] could not save capture: ${err.message}`));
         }
       },
     });
@@ -101,8 +139,23 @@ export default function Dashboard() {
     <main className="mx-auto flex w-full max-w-6xl flex-col gap-4 p-4">
       <div className="flex items-center justify-between">
         <h1 className="text-lg font-semibold">ESP32 Low Power CV</h1>
+        <label className="ml-auto mr-4 flex items-center gap-2 text-xs">
+          Model input resolution
+          <select
+            className="border border-zinc-400 bg-transparent px-1 py-0.5 disabled:opacity-50 dark:border-zinc-600"
+            value={modelRes}
+            disabled={exp.running || exp.starting}
+            onChange={changeModelRes}
+          >
+            {RESOLUTIONS.map((r) => (
+              <option key={r} value={r}>
+                {r}x{r}
+              </option>
+            ))}
+          </select>
+        </label>
         <span className="text-xs">
-          ESP32 ({DEFAULT_ESP_URL}):{" "}
+          ESP32 ({espUrl}):{" "}
           <span
             className={
               status === "connected"
@@ -121,12 +174,12 @@ export default function Dashboard() {
           <EspSerialLog logs={espLogs} onClear={() => setEspLogs([])} />
           <WebsiteSerialLog logs={websiteLogs} onClear={() => setWebsiteLogs([])} />
         </div>
-        <LastImage image={lastImage} />
+        <LastImage image={lastImage} modelRes={modelRes} />
       </div>
       <ExperimentControls
         connected={status === "connected"}
         exp={exp}
-        onBegin={(settings) => runner.begin(settings)}
+        onBegin={(settings) => runner.begin({ ...settings, resolution: modelRes })}
         onEnd={() => runner.end()}
         onCaptureFrame={() => espRef.current?.requestCameraFrame()}
         onCaptureInference={() => espRef.current?.requestModelInference()}

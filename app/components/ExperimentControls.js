@@ -25,11 +25,11 @@ export default function ExperimentControls({
 }) {
   const [settings, setSettings] = useState({
     numImages: "100",
+    checkpoint: "",
     modelType: "",
     experimentType: "latency_energy",
     seed: "0",
     warmup: "2",
-    resolution: "224",
     mode: "error",
   });
   const set = (key) => (e) => setSettings((s) => ({ ...s, [key]: e.target.value }));
@@ -40,7 +40,8 @@ export default function ExperimentControls({
   let statusText = "idle";
   if (exp.starting) statusText = "starting…";
   else if (exp.running) {
-    statusText = `${PHASE_LABEL[exp.phase] ?? exp.phase} · ${exp.done}/${exp.total}`;
+    statusText = `${PHASE_LABEL[exp.phase] ?? exp.phase} · ${exp.done}/${exp.target}`;
+    if (exp.target < exp.total) statusText += ` (checkpoint; ${exp.total} total)`;
   }
 
   return (
@@ -65,6 +66,18 @@ export default function ExperimentControls({
             disabled={busy}
             value={settings.numImages}
             onChange={set("numImages")}
+          />
+        </label>
+        <label className="flex flex-col gap-1">
+          Num this checkpoint <span className="text-xs text-zinc-500">(blank = all)</span>
+          <input
+            type="number"
+            min={1}
+            placeholder="all"
+            className={inputClass}
+            disabled={busy}
+            value={settings.checkpoint}
+            onChange={set("checkpoint")}
           />
         </label>
         <label className="flex flex-col gap-1">
@@ -98,22 +111,6 @@ export default function ExperimentControls({
             value={settings.seed}
             onChange={set("seed")}
           />
-        </label>
-        <label className="flex flex-col gap-1">
-          Input resolution{" "}
-          {!isAccuracy && <span className="text-xs text-zinc-500">(accuracy only)</span>}
-          <select
-            className={inputClass}
-            disabled={busy || !isAccuracy}
-            value={settings.resolution}
-            onChange={set("resolution")}
-          >
-            {[96, 128, 160, 224].map((r) => (
-              <option key={r} value={r}>
-                {r}x{r}
-              </option>
-            ))}
-          </select>
         </label>
         <label className="flex flex-col gap-1">
           Warm-up inferences{" "}

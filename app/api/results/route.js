@@ -1,4 +1,4 @@
-import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rename, unlink, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { RESULTS_DIR, resultsFile } from "@/lib/server/paths";
 
@@ -44,8 +44,34 @@ export async function PUT(req) {
   }
 
   // Write to a temp file then rename, so a crash never leaves half a JSON.
-  const tmp = `${file}.tmp`;
-  await writeFile(tmp, JSON.stringify(body, null, 2));
-  await rename(tmp, file);
+  // Each request gets its own temp name so two saves can't trip over each other.
+  const tmp = `${file}.${process.pid}.${++tmpCounter}.tmp`;
+  const json = JSON.stringify(body, null, 2);
+  await writeFile(tmp, json);
+  try {
+    await renameWithRetry(tmp, file);
+  } catch (err) {
+    // Still locked after the retries: write in place so the data isn't lost.
+    console.warn(`[results] rename kept failing (${err.code}); writing ${path.basename(file)} directly`);
+    await writeFile(file, json);
+    await unlink(tmp).catch(() => {});
+  }
   return Response.json({ ok: true, file: path.relative(process.cwd(), file) });
+}
+
+let tmpCounter = 0;
+
+// On Windows, replacing a file fails with EPERM/EBUSY/EACCES while another
+// program briefly has it open (an editor showing it, antivirus or OneDrive
+// scanning it, a script reading it). That lock lasts milliseconds, so retry.
+const RETRY_CODES = new Set(["EPERM", "EBUSY", "EACCES"]);
+async function renameWithRetry(from, to, attempts = 8) {
+  for (let i = 0; ; i++) {
+    try {
+      return await rename(from, to);
+    } catch (err) {
+      if (!RETRY_CODES.has(err.code) || i >= attempts - 1) throw err;
+      await new Promise((r) => setTimeout(r, 25 * 2 ** i)); // 25 ms … ~3 s total
+    }
+  }
 }

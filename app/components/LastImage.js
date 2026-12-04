@@ -11,7 +11,11 @@ const CANVAS_SIZE = 608;
 // or "experiment" (evaluation image sent for an accuracy run, with the model's
 // keypoints and the ground truth).
 // Nothing is written to disk; each new image replaces the previous one.
-export default function LastImage({ image }) {
+// Keypoints are always in pixels of the image they came with (0..dim): the
+// ESP sends live captures at the model's input size, cropped exactly like the
+// model input. `modelRes` (the header setting) is only used to warn when the
+// two disagree.
+export default function LastImage({ image, modelRes }) {
   const canvasRef = useRef(null);
   const [error, setError] = useState(null);
 
@@ -65,6 +69,12 @@ export default function LastImage({ image }) {
           />
           {!image && "no image"}
           {error && <span className="p-2 text-center text-red-600">{error}</span>}
+          {image?.kind === "annotated" && modelRes && image.dim !== modelRes && (
+            <span className="absolute bottom-1 left-1 right-1 bg-yellow-100 px-1 text-xs text-yellow-800">
+              ESP sent {image.dim}x{image.dim}, but the model resolution setting is {modelRes}x
+              {modelRes}. Is the flashed model the one you think?
+            </span>
+          )}
         </div>
       </div>
     </section>
