@@ -1434,6 +1434,7 @@
           "cameraSnapshotFps": 15.385088920593262
         }
       ],
+      "modelPeakMemoryKB": 1243208,
       "summary": {
         "n": 200,
         "modelInferenceMs": {
@@ -1536,7 +1537,8 @@
           "p50": 85.54963073730471,
           "p90": 103.54916076660155,
           "p99": 203.41819580078106
-        }
+        },
+        "modelPeakMemoryKB": 1243208
       }
     },
     {
@@ -2970,6 +2972,7 @@
           "cameraSnapshotFps": 15.39764404296875
         }
       ],
+      "modelPeakMemoryKB": 1243208,
       "summary": {
         "n": 200,
         "modelInferenceMs": {
@@ -3072,7 +3075,8 @@
           "p50": 82.88492940266929,
           "p90": 91.81653951009116,
           "p99": 182.94582722981772
-        }
+        },
+        "modelPeakMemoryKB": 1243208
       }
     }
   ],
