@@ -156,7 +156,7 @@ def build_rows():
 TABLE_HEADER = [
     "Configuration", "Input\n(px)", "Params\n(M)", "MACs\n(M)", "Size\n(KB)", "Peak RAM\n(KB)",
     "MNAE P50\n(%)", "Latency P50\n(ms)", "Latency P99\n(ms)",
-    "Energy/inf.\n(mJ)", "Net energy/inf.\n(mJ)",
+    "Energy/inf.\n(mJ)", "Idle power\n(mW)", "Net energy/inf.\n(mJ)",
     "Spread P50\nlat. (ms)", "Spread\nenergy (mJ)",
 ]
 
@@ -168,7 +168,7 @@ def table_cells(r):
         f"{r['size_kb']:.0f}", fmt(le.get("mem_kb"), 0),
         fmt(acc.get("p50"), 2),
         fmt(le.get("p50"), 1), fmt(le.get("p99"), 1),
-        fmt(le.get("energy"), 1), fmt(le.get("net"), 1),
+        fmt(le.get("energy"), 1), fmt(le.get("idle"), 0), fmt(le.get("net"), 1),
         fmt(spread(le["p50_sess"]) if le else None, 1),
         fmt(spread(le["energy_sess"]) if le else None, 1),
     ]
