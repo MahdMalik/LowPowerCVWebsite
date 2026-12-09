@@ -110,6 +110,7 @@ def latency_energy(results):
         "p50_sess": [float(np.percentile(p["e2e"], 50)) for p in per],
         "p99_sess": [float(np.percentile(p["e2e"], 99)) for p in per],
         "energy_sess": [float(p["energy"].mean()) for p in per],
+        "net_sess": [float(p["net"].mean()) for p in per if p["net"].size],
         "mem_kb": mem_kb,
     }
 
@@ -182,14 +183,43 @@ def write_csv(rows):
             w.writerow(table_cells(r) + [(r["le"] or {}).get("n", ""), (r["acc"] or {}).get("n", "")])
 
 
-def draw_table(rows):
-    cells = [table_cells(r) for r in rows]
-    fig, ax = plt.subplots(figsize=(7.16, 0.2 * (len(rows) + 2)))   # IEEE text width
+# Shortened table: just the headline metrics. Measured columns show
+# "value (spread)", where spread = max - min of the two sessions' values.
+SHORT_HEADER = [
+    "Configuration", "Compute\n(MMACs)", "MNAE P50\n(%) (spread)", "Latency P50\n(ms) (spread)",
+    "Latency P99\n(ms) (spread)", "Net energy/inf.\n(mJ) (spread)",
+    "File size\n(KB)", "Peak RAM\n(KB)",
+]
+
+
+def with_spread(value, sessions, digits):
+    if value is None:
+        return "—"
+    s = spread(sessions or [])
+    return fmt(value, digits) if s is None else f"{value:.{digits}f} ({s:.{digits}f})"
+
+
+def short_table_cells(r):
+    le, acc = r["le"] or {}, r["acc"] or {}
+    return [
+        r["label"], f"{r['macs']:.1f}",
+        with_spread(acc.get("p50"), acc.get("p50_sess"), 2),
+        with_spread(le.get("p50"), le.get("p50_sess"), 1),
+        with_spread(le.get("p99"), le.get("p99_sess"), 1),
+        with_spread(le.get("net"), le.get("net_sess"), 1),
+        f"{r['size_kb']:.0f}", fmt(le.get("mem_kb"), 0),
+    ]
+
+
+def draw_table(rows, header=TABLE_HEADER, cells_of=table_cells, name="results_table",
+               width=7.16):   # 7.16 in = IEEE text width, 3.5 in = one column
+    cells = [cells_of(r) for r in rows]
+    fig, ax = plt.subplots(figsize=(width, 0.2 * (len(rows) + 2)))
     ax.axis("off")
-    t = ax.table(cellText=cells, colLabels=TABLE_HEADER, loc="center", cellLoc="center")
+    t = ax.table(cellText=cells, colLabels=header, loc="center", cellLoc="center")
     t.auto_set_font_size(False)
     t.set_fontsize(6)
-    t.auto_set_column_width(list(range(len(TABLE_HEADER))))
+    t.auto_set_column_width(list(range(len(header))))
     for (row, col), cell in t.get_celld().items():
         cell.set_linewidth(0.4)
         if row == 0:
@@ -200,7 +230,7 @@ def draw_table(rows):
             cell.set_text_props(ha="left")
             cell._loc = "left"
     for ext in ("png", "pdf"):
-        fig.savefig(OUT / f"results_table.{ext}", dpi=300, bbox_inches="tight", pad_inches=0.02)
+        fig.savefig(OUT / f"{name}.{ext}", dpi=300, bbox_inches="tight", pad_inches=0.02)
     plt.close(fig)
 
 
@@ -259,6 +289,7 @@ def main():
     rows = build_rows()
     write_csv(rows)
     draw_table(rows)
+    draw_table(rows, SHORT_HEADER, short_table_cells, "results_table_short", width=3.5)
     draw_tradeoff(rows)
 
     print()

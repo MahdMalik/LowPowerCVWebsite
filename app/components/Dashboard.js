@@ -15,6 +15,12 @@ const MODEL_RES_KEY = "modelResolution";
 // How many ESP serial log entries to keep before dropping the oldest.
 const MAX_ESP_LOGS = 500;
 
+// Delay (ms) between clicking "Capture cam frame + inference" and asking the
+// ESP for it, e.g. to get your hand in front of the camera. Set
+// NEXT_PUBLIC_CAPTURE_DELAY_MS in .env.local; 0 or unset sends immediately.
+// Read at build time, so restart `npm run dev` after changing it.
+const CAPTURE_DELAY_MS = Math.max(0, Number(process.env.NEXT_PUBLIC_CAPTURE_DELAY_MS) || 0);
+
 function timestamp(line) {
   return `${new Date().toLocaleTimeString()}  ${line}`;
 }
@@ -70,6 +76,23 @@ export default function Dashboard() {
   // Read inside the socket callback, which is created once.
   const modelResRef = useRef(224);
 
+  // Pending delayed capture, so a second click restarts the countdown instead
+  // of queueing another request. Cleared on unmount.
+  const captureTimerRef = useRef(null);
+  useEffect(() => () => clearTimeout(captureTimerRef.current), []);
+  const captureInference = () => {
+    clearTimeout(captureTimerRef.current);
+    if (CAPTURE_DELAY_MS <= 0) {
+      espRef.current?.requestModelInference();
+      return;
+    }
+    addWebsiteLog(`capturing frame + inference in ${CAPTURE_DELAY_MS / 1000} s`);
+    captureTimerRef.current = setTimeout(() => {
+      captureTimerRef.current = null;
+      espRef.current?.requestModelInference();
+    }, CAPTURE_DELAY_MS);
+  };
+
   // Experiment state lives outside React; the UI just subscribes to it.
   const [runner] = useState(() => new ExperimentRunner());
   const exp = useSyncExternalStore(runner.subscribe, runner.getState, runner.getState);
@@ -85,54 +108,86 @@ export default function Dashboard() {
   );
 
   useEffect(() => {
-    // ?esp=ws://host:port/ws in the page URL overrides the ESP address
-    // (another IP, or a mock server for testing).
-    const url = new URLSearchParams(window.location.search).get("esp") || DEFAULT_ESP_URL;
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- shown in the header
-    setEspUrl(url);
-    const esp = new EspSocket(url, {
-      onStatus: (s) => {
-        setStatus(s);
-        if (s === "disconnected") runner.handleDisconnect();
-      },
-      onLog: addWebsiteLog,
-      onSent: (obj) => addWebsiteLog(`sent ${MsgTypeName[obj.t] ?? obj.t}`),
-      onMessage: (msg) => {
-        if (msg.type === "serialLog") {
-          addEspEntry({ kind: "log", level: msg.level, text: msg.text, time: msg.time });
-          return;
+    let cancelled = false;
+    let esp = null;
+
+    // Where to find the ESP, first match wins:
+    //  1. ?esp=ws://host:port/ws in the page URL (another IP, or a mock server)
+    //  2. NEXT_PUBLIC_ESP_WS_URL in .env.local (pin one address)
+    //  3. /api/esp-url: picks DUBAI_IP / ROBONET_IP / SOFTAP_IP from the
+    //     laptop's current Wi-Fi network
+    //  4. the SoftAP default, ws://192.168.4.1/ws
+    async function resolveUrl() {
+      const fromQuery = new URLSearchParams(window.location.search).get("esp");
+      if (fromQuery) return fromQuery;
+      if (process.env.NEXT_PUBLIC_ESP_WS_URL) return process.env.NEXT_PUBLIC_ESP_WS_URL;
+      try {
+        const r = await fetch("/api/esp-url", { cache: "no-store" });
+        const { ssid, network, url } = await r.json();
+        if (url) {
+          addWebsiteLog(`Wi-Fi "${ssid ?? "unknown"}" -> ${network} -> ${url}`);
+          return url;
         }
-        addEspEntry({ kind: "msg", text: describeIncoming(msg), time: Date.now() });
-        if (runner.handleMessage(msg)) return;
-        if (msg.type === "cameraFrame") {
-          setLastImage({ kind: "raw", dim: msg.dim, bytes: msg.bytes });
-        } else if (msg.type === "modelInference") {
-          setLastImage({
-            kind: "annotated",
-            dim: msg.dim,
-            bytes: msg.bytes,
-            keypoints: msg.keypoints,
-          });
-          // Keep a copy on disk (debug/) so a bad prediction can be inspected.
-          saveDebugCapture({ ...msg, modelRes: modelResRef.current })
-            .then(({ files, checks: c }) =>
-              addWebsiteLog(
-                `[debug] saved ${files[1]} | ${c.count} kp, bbox x ${c.bbox?.xMin}-${c.bbox?.xMax} ` +
-                  `y ${c.bbox?.yMin}-${c.bbox?.yMax}, palm ${c.palmSize}px @ ${c.palmAngleDeg}°, ` +
-                  `${c.outOfImage} outside image`,
-              ),
-            )
-            .catch((err) => addWebsiteLog(`[debug] could not save capture: ${err.message}`));
-        }
-      },
+      } catch (err) {
+        addWebsiteLog(`could not detect Wi-Fi network (${err.message}); using SoftAP address`);
+      }
+      return DEFAULT_ESP_URL;
+    }
+
+    resolveUrl().then((url) => {
+      if (cancelled) return;
+      setEspUrl(url);
+      connect(url);
     });
-    espRef.current = esp;
-    runner.attach(esp, {
-      log: addWebsiteLog,
-      onImage: (img) => setLastImage({ kind: "experiment", ...img }),
-    });
-    esp.connect();
-    return () => esp.close();
+    return () => {
+      cancelled = true;
+      esp?.close();
+    };
+
+    function connect(url) {
+      esp = new EspSocket(url, {
+        onStatus: (s) => {
+          setStatus(s);
+          if (s === "disconnected") runner.handleDisconnect();
+        },
+        onLog: addWebsiteLog,
+        onSent: (obj) => addWebsiteLog(`sent ${MsgTypeName[obj.t] ?? obj.t}`),
+        onMessage: (msg) => {
+          if (msg.type === "serialLog") {
+            addEspEntry({ kind: "log", level: msg.level, text: msg.text, time: msg.time });
+            return;
+          }
+          addEspEntry({ kind: "msg", text: describeIncoming(msg), time: Date.now() });
+          if (runner.handleMessage(msg)) return;
+          if (msg.type === "cameraFrame") {
+            setLastImage({ kind: "raw", dim: msg.dim, bytes: msg.bytes });
+          } else if (msg.type === "modelInference") {
+            setLastImage({
+              kind: "annotated",
+              dim: msg.dim,
+              bytes: msg.bytes,
+              keypoints: msg.keypoints,
+            });
+            // Keep a copy on disk (debug/) so a bad prediction can be inspected.
+            saveDebugCapture({ ...msg, modelRes: modelResRef.current })
+              .then(({ files, checks: c }) =>
+                addWebsiteLog(
+                  `[debug] saved ${files[1]} | ${c.count} kp, bbox x ${c.bbox?.xMin}-${c.bbox?.xMax} ` +
+                    `y ${c.bbox?.yMin}-${c.bbox?.yMax}, palm ${c.palmSize}px @ ${c.palmAngleDeg}°, ` +
+                    `${c.outOfImage} outside image`,
+                ),
+              )
+              .catch((err) => addWebsiteLog(`[debug] could not save capture: ${err.message}`));
+          }
+        },
+      });
+      espRef.current = esp;
+      runner.attach(esp, {
+        log: addWebsiteLog,
+        onImage: (img) => setLastImage({ kind: "experiment", ...img }),
+      });
+      esp.connect();
+    }
   }, [addEspEntry, addWebsiteLog, runner]);
 
   return (
@@ -182,7 +237,7 @@ export default function Dashboard() {
         onBegin={(settings) => runner.begin({ ...settings, resolution: modelRes })}
         onEnd={() => runner.end()}
         onCaptureFrame={() => espRef.current?.requestCameraFrame()}
-        onCaptureInference={() => espRef.current?.requestModelInference()}
+        onCaptureInference={captureInference}
       />
     </main>
   );
