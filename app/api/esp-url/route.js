@@ -1,5 +1,6 @@
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
+import { connection } from "next/server";
 
 const run = promisify(execFile);
 
@@ -16,8 +17,6 @@ const run = promisify(execFile);
 // An *_IP value can be a bare IP ("192.168.1.50") or a full ws:// URL.
 // WIFI_SSID_1 / WIFI_SSID_2 are the same variables the ESP build reads, so the
 // network names only live in one place.
-
-export const dynamic = "force-dynamic"; // re-check the network on every request
 
 const WS_PORT = 80;
 const WS_PATH = "/ws";
@@ -50,6 +49,9 @@ async function currentSsid() {
 }
 
 export async function GET() {
+  // Never prerender or cache this: the network can change between requests.
+  // (With cacheComponents on, this replaces `export const dynamic`.)
+  await connection();
   const ssid = await currentSsid();
   const env = process.env;
 

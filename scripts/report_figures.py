@@ -121,10 +121,16 @@ def accuracy(results):
         return None
     per = [nums([d.get("mnae") for d in s["data"]]) for s in sess]
     allv = np.concatenate(per)
+    # PCK@0.2 (percent of keypoints within 0.2 palm sizes). Only runs made
+    # after the website started recording it have it; None otherwise.
+    pck_per = [nums([d.get("pck20") for d in s["data"]]) for s in sess]
+    pck_all = np.concatenate(pck_per)
     return {
         "n": int(allv.size),
         "p50": float(np.percentile(allv, 50)),
         "p50_sess": [float(np.percentile(v, 50)) for v in per],
+        "pck20": float(pck_all.mean()) if pck_all.size else None,
+        "pck20_sess": [float(v.mean()) for v in pck_per if v.size],
     }
 
 
@@ -156,7 +162,7 @@ def build_rows():
 
 TABLE_HEADER = [
     "Configuration", "Input\n(px)", "Params\n(M)", "MACs\n(M)", "Size\n(KB)", "Peak RAM\n(KB)",
-    "MNAE P50\n(%)", "Latency P50\n(ms)", "Latency P99\n(ms)",
+    "MNAE P50\n(%)", "PCK@0.2\n(%)", "Latency P50\n(ms)", "Latency P99\n(ms)",
     "Energy/inf.\n(mJ)", "Idle power\n(mW)", "Net energy/inf.\n(mJ)",
     "Spread P50\nlat. (ms)", "Spread\nenergy (mJ)",
 ]
@@ -167,7 +173,7 @@ def table_cells(r):
     return [
         r["label"], f"{r['res']}", f"{r['params'] / 1e6:.2f}", f"{r['macs']:.1f}",
         f"{r['size_kb']:.0f}", fmt(le.get("mem_kb"), 0),
-        fmt(acc.get("p50"), 2),
+        fmt(acc.get("p50"), 2), fmt(acc.get("pck20"), 1),
         fmt(le.get("p50"), 1), fmt(le.get("p99"), 1),
         fmt(le.get("energy"), 1), fmt(le.get("idle"), 0), fmt(le.get("net"), 1),
         fmt(spread(le["p50_sess"]) if le else None, 1),
