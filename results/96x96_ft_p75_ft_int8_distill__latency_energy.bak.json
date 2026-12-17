@@ -1,0 +1,375 @@
+{
+  "modelType": "96x96_ft_p75_ft_int8_distill",
+  "experimentType": "latency_energy",
+  "numImages": 400,
+  "sessions": [
+    {
+      "session": 1,
+      "startedAt": "2026-12-17T01:28:45.924Z",
+      "endedAt": "2026-12-17T01:28:57.165Z",
+      "endReason": "ESP32 disconnected",
+      "target": 200,
+      "data": [],
+      "startingIdlePower": 606.0257975260416,
+      "startingIdlePowerStd": 223.18436716028938,
+      "startingAvgEnergy": 186.02169036865234,
+      "startingAvgEnergyStd": 68.50026906442365,
+      "startingIdleSamples": 3,
+      "startingIdleData": [
+        {
+          "avgPower": 406.2540283203125,
+          "energyUsed": 124.6585922241211
+        },
+        {
+          "avgPower": 564.9163208007812,
+          "energyUsed": 173.4803924560547
+        },
+        {
+          "avgPower": 846.9070434570312,
+          "energyUsed": 259.92608642578125
+        }
+      ],
+      "endingIdlePower": null,
+      "endingIdlePowerStd": null,
+      "endingAvgEnergy": null,
+      "endingAvgEnergyStd": null,
+      "endingIdleSamples": 0,
+      "endingIdleData": [],
+      "warmupInferences": 2,
+      "warmupData": [],
+      "modelPeakMemoryKB": 300.7109375,
+      "modelMemory": {
+        "peakRamKB": 300.7109375,
+        "activationArenaKB": 171,
+        "persistentArenaKB": 128.4453125,
+        "arenaLocation": "psram",
+        "peakTensorKB": 162,
+        "peakOp": 3,
+        "peakOpName": "CONV_2D",
+        "peakTensors": [
+          {
+            "name": "model_1/model/re_lu_2/Relu6;model_1/mod",
+            "bytes": 129024,
+            "shape": "[1,48,48,56]"
+          },
+          {
+            "name": "model_1/model/batch_normalization_2/Fus",
+            "bytes": 36864,
+            "shape": "[1,48,48,16]"
+          }
+        ]
+      },
+      "summary": {
+        "n": 0,
+        "modelInferenceMs": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "p50": null,
+          "p75": null,
+          "p90": null,
+          "p99": null
+        },
+        "preprocessingMs": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "p50": null,
+          "p75": null,
+          "p90": null,
+          "p99": null
+        },
+        "endToEndMs": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "p50": null,
+          "p75": null,
+          "p90": null,
+          "p99": null
+        },
+        "energyPerInference": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "p50": null,
+          "p75": null,
+          "p90": null,
+          "p99": null
+        },
+        "avgPowerPerInference": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "p50": null,
+          "p75": null,
+          "p90": null,
+          "p99": null
+        },
+        "cameraSnapshotFps": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "p50": null,
+          "p75": null,
+          "p90": null,
+          "p99": null
+        },
+        "idleBaselinePower": null,
+        "idleSamplePower": {
+          "n": 3,
+          "mean": 606.0257975260416,
+          "std": 223.18436716028938,
+          "min": 406.2540283203125,
+          "max": 846.9070434570312,
+          "p50": 564.9163208007812,
+          "p75": 705.9116821289062,
+          "p90": 790.5088989257813,
+          "p99": 841.2672290039063
+        },
+        "idleSampleEnergy": {
+          "n": 3,
+          "mean": 186.02169036865234,
+          "std": 68.50026906442365,
+          "min": 124.6585922241211,
+          "max": 259.92608642578125,
+          "p50": 173.4803924560547,
+          "p75": 216.70323944091797,
+          "p90": 242.63694763183594,
+          "p99": 258.1971725463867
+        },
+        "netEnergyPerInference": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "p50": null,
+          "p75": null,
+          "p90": null,
+          "p99": null
+        },
+        "netPowerPerInference": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "p50": null,
+          "p75": null,
+          "p90": null,
+          "p99": null
+        },
+        "modelPeakMemoryKB": 300.7109375,
+        "modelMemory": {
+          "peakRamKB": 300.7109375,
+          "activationArenaKB": 171,
+          "persistentArenaKB": 128.4453125,
+          "arenaLocation": "psram",
+          "peakTensorKB": 162,
+          "peakOp": 3,
+          "peakOpName": "CONV_2D",
+          "peakTensors": [
+            {
+              "name": "model_1/model/re_lu_2/Relu6;model_1/mod",
+              "bytes": 129024,
+              "shape": "[1,48,48,56]"
+            },
+            {
+              "name": "model_1/model/batch_normalization_2/Fus",
+              "bytes": 36864,
+              "shape": "[1,48,48,16]"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "sessions": 0,
+    "n": 0,
+    "modelInferenceMs": {
+      "n": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "max": null,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "p99": null
+    },
+    "preprocessingMs": {
+      "n": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "max": null,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "p99": null
+    },
+    "endToEndMs": {
+      "n": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "max": null,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "p99": null
+    },
+    "energyPerInference": {
+      "n": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "max": null,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "p99": null
+    },
+    "avgPowerPerInference": {
+      "n": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "max": null,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "p99": null
+    },
+    "cameraSnapshotFps": {
+      "n": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "max": null,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "p99": null
+    },
+    "idleBaselinePower": null,
+    "idleSamplePower": {
+      "n": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "max": null,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "p99": null
+    },
+    "idleSampleEnergy": {
+      "n": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "max": null,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "p99": null
+    },
+    "netEnergyPerInference": {
+      "n": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "max": null,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "p99": null
+    },
+    "netPowerPerInference": {
+      "n": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "max": null,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "p99": null
+    },
+    "modelPeakMemoryKB": null,
+    "modelMemory": null,
+    "betweenSessions": {
+      "modelInferenceMsP50": {
+        "n": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "p99": null
+      },
+      "modelInferenceMsP99": {
+        "n": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "p99": null
+      },
+      "endToEndMsP50": {
+        "n": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "p99": null
+      },
+      "energyPerInferenceMean": {
+        "n": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "p99": null
+      },
+      "netEnergyPerInferenceMean": {
+        "n": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "p99": null
+      }
+    }
+  },
+  "updatedAt": "2026-12-17T01:28:57.165Z"
+}
